@@ -17,6 +17,11 @@ Working with Python. UTC 3pm (4pm UK Local Time)  Click here for access
 Working with C/C++ UTC 12am (8pm EST Local Time) Click here for access
 
 
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
+
 
 For security reasons, you must register with an email address, after which you will receive a link to access the webinars.  You must also confirm that you are aged 13+. All seminars will also be available on line after the seminar time and can then be viewed at any time.  
 
