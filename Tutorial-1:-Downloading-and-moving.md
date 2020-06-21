@@ -22,6 +22,11 @@ Remember, for help/advice, or if you want to share ideas, head to discord.
 
 Here we step through the example code developed step by step. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code1.py).
 
+
+***
+
+First we initalise the robot and sensors
+
 ``` Python
 from controller import Robot
 
@@ -58,6 +63,10 @@ speeds = [max_velocity,max_velocity]
 wheel_left.setPosition(float("inf"))
 wheel_right.setPosition(float("inf"))
 
+```
+We setup some functions to control the movement of the robot.
+
+``` Python
 def turn_right():
     #set left wheel speed
     speeds[0] = 0.6 * max_velocity
@@ -76,6 +85,10 @@ def spin():
     #set right wheel speed
     speeds[1] = -0.6 * max_velocity
 
+```
+Here we have the main body of the program 
+
+``` Python
 while robot.step(timeStep) != -1:
     speeds[0] = max_velocity
     speeds[1] = max_velocity
