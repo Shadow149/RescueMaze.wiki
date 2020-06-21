@@ -8,7 +8,7 @@ We summarise some of the key rules here, however, the rule should be consulted f
 <img align="centre" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules1.png">
 
 ### Swamps, Traps & Obstacles
-<img align="centre" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules2.PNG">
+<img align="centre" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules2.png"">
 ### Victims
-<img align="centre" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules3.PNG">
+<img align="centre" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules3.png"">
 ### Lack of Progress
