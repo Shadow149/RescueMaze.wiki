@@ -37,9 +37,6 @@ For security reasons, you must register with an email address, after which you w
 
 ***
 
-## Rules
-Draft rules can be found [here](https://junior.robocup.org/wp-content/uploads/2020Rules/final_2020rules/2020-RCJNewSim-Draft-051820.pdf ).
-Please not these are draft, so there may need to be some refinement, and qualifications.  Please let us know if you have any queries regarding the rules
 
 ## Support & Assistance
 
