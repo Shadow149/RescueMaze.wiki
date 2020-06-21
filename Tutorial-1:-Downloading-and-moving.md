@@ -8,7 +8,7 @@ The video will be posted shortly after the tutorial session on Tuesday.
 The exemplar code used in the seminar video an be found here.
 
 ## Field 
-The field/environment which accompanies this tutorial can be found here. 
+The field/environment which accompanies this tutorial can be found here.   We also have a short video showing how to change fields here. 
 
 ## Tasks/Activities
 After working on this seminar, work through the following tasks (of increasing difficulty):
