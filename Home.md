@@ -1,4 +1,4 @@
-## About
+## Erebus Rescue Maze Simulator
 
 <img align="right" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/environment.JPG">
 
