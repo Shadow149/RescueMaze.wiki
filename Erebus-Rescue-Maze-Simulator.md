@@ -10,11 +10,11 @@ From this site, you will obtain guides for learning include online meeting and t
 
 ## RoboCupJunior 2020 Online Seminars (23rd-27th June)
 
-**When**
-When & Where:  Jun 23, 24, 25, and 27, 2020
+### When & Where
+These seminars will be held:  Jun 23, 24, 25, and 27, 2020
 
-* Working with Python. UTC 3pm (4pm UK Local Time)  [Click here](https://mit.zoom.us/meeting/register/tJcrc-GspjksG9bQpuM-aFVlItkFMvvRVo5I) for access
-* Working with C/C++ UTC 12am (8pm EST Local Time)[Click here](https://stormingrobots.zoom.us/meeting/register/tJ0rduCsqzsvH9w2S4P6WAf2NIdR3CqacTQE) for access
+* **Working with Python. UTC 3pm (4pm UK Local Time)**  [Click here](https://mit.zoom.us/meeting/register/tJcrc-GspjksG9bQpuM-aFVlItkFMvvRVo5I) for access
+* **Working with C/C++ UTC 12am (8pm EST Local Time)** [Click here](https://stormingrobots.zoom.us/meeting/register/tJ0rduCsqzsvH9w2S4P6WAf2NIdR3CqacTQE) for access
 
 
 Seminar Date | What will be covered
@@ -28,6 +28,7 @@ Saturday, June 27rd | Online virtual competition - submit your programs!
 For security reasons, you must register with an email address, after which you will receive a link to access the webinars.  You must also confirm that you are aged 13+. All seminars will also be available on line after the seminar time and can then be viewed at any time.  
 
 Please sign up to the mailing list to receiving information about the program here.
+
 To sign up for the mini-contest at the end of the week, please sign up here. (One sign up per everyone that would like to participate)
 
 ## Rules
@@ -36,10 +37,11 @@ Please not these are draft, so there may need to be some refinement, and qualifi
 
 ## Support & Assistance
 
-•	Ask questions, get rapid response and discuss with other participants
+If you need help/assistance (however small!) please do get in touch; there are a number of ways to do this.
+
+* **Discord.** Ask questions, get rapid response and discuss with other participants
 Join: https://discord.gg/3g9bCRc
-(Link can be found on the wiki page)
-Forum
-•	Ask questions regarding the rules or infrastructure
+* **RCJ Forum.** Ask questions regarding the rules or infrastructure
 https://junior.forum.robocup.org/
-(Link can be found on the wiki page)
+
+* Contact us directly at: sdfsdf@gmail.com
