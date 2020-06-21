@@ -1,4 +1,19 @@
-# Erebus Simulator
+# Menu
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
+
+## Installation
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
+
+## Technical Details
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
+
+## Tutorials
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
