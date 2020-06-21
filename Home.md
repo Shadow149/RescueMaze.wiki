@@ -27,11 +27,11 @@ Saturday, June 27rd | Online virtual competition - submit your programs!
 
 For security reasons, you must register with an email address, after which you will receive a link to access the webinars.  You must also confirm that you are aged 13+. All seminars will also be available on line after the seminar time and can then be viewed at any time.  
 
-<mark>Friday</mark>
+** Please make sure you have signed up to the following to participate!:**
+* Sign up to the mailing list to receive updates
+* Sign up for the mini-contest at the end of the week (so we know numbers!) - one sign up per person who wants to take part.
+* Complete this RCJ form 
 
-Please sign up to the mailing list to receiving information about the program here.
-
-To sign up for the mini-contest at the end of the week, please sign up here. (One sign up per everyone that would like to participate)
 
 ## Rules
 Draft rules can be found [here](https://junior.robocup.org/wp-content/uploads/2020Rules/final_2020rules/2020-RCJNewSim-Draft-051820.pdf ).
