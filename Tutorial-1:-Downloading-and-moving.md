@@ -17,8 +17,7 @@ Remember, for help/advice, or if you want to share ideas, head to discord.
 ## Exemplar Code
 
 The exemplar code used in this tutorial is given here:
-'''
-
+``` Python
 from controller import Robot
 
 timeStep = 32
@@ -91,4 +90,5 @@ while robot.step(timeStep) != -1:
     wheel_left.setVelocity(speeds[0])
     wheel_right.setVelocity(speeds[1])
     
-'''
+
+```
