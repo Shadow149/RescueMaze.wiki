@@ -8,6 +8,8 @@ The video will be posted shortly after the tutorial session on Tuesday.
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field1.png" width =200>
 The field/environment which accompanies this tutorial can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/day1version1.wbt).   We also have a short video showing how to change fields here. 
 
+<a id="raw-url" href="https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/day1version1.wbt">Download FILE</a>
+
 ## Tasks/Activities
 After working on this seminar, work through the following tasks (of increasing difficulty):
 * Move along the inner walls of the maze environment/track walls - use the distance sensors to move along a wall and follow it
