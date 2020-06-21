@@ -6,10 +6,11 @@ We summarise some of the key rules here, however, the rule should be consulted f
 ### The Maze Based Simulation Environment
 
 <img align="center" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules1.png">
+
 Robots must search a maze like world with edge and middle 'floating walls' to find as many victims as possible.  Each game lasts 8 minutes.
 
 ### Swamps, Traps & Obstacles
-<img align="left" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules2.png">
+<img width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules2.png">
 
 
 
