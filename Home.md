@@ -21,8 +21,8 @@ These seminars will be held:  Jun 23, 24, 25, and 27, 2020
 Seminar Date | What will be covered
 ------------------ | ------------------
 Tuesday, June 23rd | [Tutorial 1:](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Downloading-and-moving) Introduction, installation and getting started with basic movement
-Wednesday, June 24rd | Tutorial 2: Sensing, and victim detection
-Thursday, June 25rd | Tutorial 3: More advanced navigation & sensing.  **Mini-challenge field released**
+Wednesday, June 24rd | [Tutorial 2](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-2:-Sensing-&-Victim-Detection) Sensing, and victim detection
+Thursday, June 25rd | [Tutorial 3](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-3:-Getting-Competition-Ready)More advanced navigation & sensing.  **Mini-challenge field released**
 Friday, June 26rd | **No online seminar** work on your programs!
 Saturday, June 27rd | Online virtual competition - submit your programs!
 
