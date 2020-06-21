@@ -3,10 +3,12 @@ Please not these are draft, so there may need to be some refinement, and qualifi
 
 We summarise some of the key rules here, however, the rule should be consulted for the final definitions.
 
-## The Maze Based Simulation Environment
+### The Maze Based Simulation Environment
 
-## Swamps, Traps & Obstacles
+<img align="centre" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules1.PNG">
 
-## Victims
-
-## Lack of Progress
+### Swamps, Traps & Obstacles
+<img align="centre" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules2.PNG">
+### Victims
+<img align="centre" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules3.PNG">
+### Lack of Progress
