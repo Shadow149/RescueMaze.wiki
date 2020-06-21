@@ -13,6 +13,6 @@ The field/environment which accompanies this tutorial can be found here.
 ## Tasks/Activities
 After working on this seminar, work through the following tasks (of increasing difficulty):
 * Move along the inner walls of the maze environment/track walls - use the distance sensors to move along a wall and follow it
-* Generate a list of where you have already explored, and choose to avoid this area
+* Generate maps of where you have already explored, to allow for efficient searching 
 
 Remember, for help/advice, or if you want to share ideas, head to discord.
