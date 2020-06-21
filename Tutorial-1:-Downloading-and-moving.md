@@ -16,7 +16,8 @@ Remember, for help/advice, or if you want to share ideas, head to discord.
 
 ## Exemplar Code
 
-The exemplar code used in this tutorial is given here:
+The exemplar code which we develop in the seminar.  Try and build this up by yourself first, referring back to this if you need.  
+
 ``` Python
 from controller import Robot
 
