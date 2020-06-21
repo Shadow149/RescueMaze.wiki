@@ -5,7 +5,7 @@ It is built on the Webots, a robotic simulation platform designed for a professi
 
 From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
 
-![](https://github.com/Shadow149/RescueMaze/raw/master/docs/images/environment.JPG)
+![](https://github.com/Shadow149/RescueMaze/raw/master/docs/images/environment.JPGs=200)
 
 ## RoboCupJunior 2020 Online Seminars (23rd-27th June)
 
