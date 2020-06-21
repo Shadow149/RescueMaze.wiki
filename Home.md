@@ -27,6 +27,8 @@ Saturday, June 27rd | Online virtual competition - submit your programs!
 
 For security reasons, you must register with an email address, after which you will receive a link to access the webinars.  You must also confirm that you are aged 13+. All seminars will also be available on line after the seminar time and can then be viewed at any time.  
 
+<p>Some Markdown text with <span style="color:blue">some <em>blue</em> text</span>.</p>
+
 Please sign up to the mailing list to receiving information about the program here.
 
 To sign up for the mini-contest at the end of the week, please sign up here. (One sign up per everyone that would like to participate)
