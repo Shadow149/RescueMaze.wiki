@@ -47,4 +47,4 @@ Join: https://discord.gg/3g9bCRc
 * **RCJ Forum.** Ask questions regarding the rules or infrastructure
 https://junior.forum.robocup.org/
 
-* Contact us directly at: sdfsdf@gmail.com
+* Contact us directly at: erebusrescuemaze@gmail.com 
