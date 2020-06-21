@@ -13,9 +13,10 @@
 * [C/C++ Tutorials][cpp]
 
 ## Platform Details
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [The Robot][rob]
+* [Abstraction Layer][abs]
+* [Competition Controller][co]
+* [Generating New Worlds][gen]
 
 
 
@@ -27,3 +28,7 @@
 [t2]: https://github.com/Shadow149/RescueMaze/wiki/Tutorial-2:-Sensing-&-Victim-Detection
 [t3]: https://github.com/Shadow149/RescueMaze/wiki/Tutorial-3:-Getting-Competition-Ready
 [cpp]: https://github.com/Shadow149/RescueMaze/wiki/C-Cpp-Tutorials
+[abs]: https://github.com/Shadow149/RescueMaze/wiki/Abstraction-Layer
+[co]: https://github.com/Shadow149/RescueMaze/wiki/Competition-Controller
+[gen]: https://github.com/Shadow149/RescueMaze/wiki/Map-Generation
+[rob]: https://github.com/Shadow149/RescueMaze/wiki/Robot-Details
