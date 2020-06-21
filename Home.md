@@ -16,7 +16,7 @@ These seminars will be held:  Jun 23, 24, 25, and 27, 2020
 * **Python Webinars. UTC 3pm (4pm UK Local Time)**  [Click here](https://mit.zoom.us/meeting/register/tJcrc-GspjksG9bQpuM-aFVlItkFMvvRVo5I) for access
 * **C/C++ Webinars. UTC 12am (8pm EST Local Time)** [Click here](https://stormingrobots.zoom.us/meeting/register/tJ0rduCsqzsvH9w2S4P6WAf2NIdR3CqacTQE) for access
 
-For security reasons, you must register with an email address, after which you will receive a link to access the webinars.  You must also confirm that you are aged 13+. All seminars will also be available on line after the seminar time and can then be viewed at any time.  
+For security reasons to access these webinars you will be asked to provide an email address after which you will immediately receive a link to access the webinars.  You must also confirm that you are aged 13+. All seminars will also be available on line after the seminar time and can then be viewed at any time.  
 
 Seminar Date | What will be covered
 ------------------ | ------------------
