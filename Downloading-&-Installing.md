@@ -2,7 +2,7 @@
 
 There are key components:
 
-<img align="center" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/comp.png">
+<img align="center" width="600" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/comp.png">
 
 1. *Webots Simulator* - as the environment
 2. *Competition Controller* -
