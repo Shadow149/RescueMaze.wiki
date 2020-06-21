@@ -2,11 +2,11 @@
 
 <img align="right" width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/environment.JPG">
 
-Erebus is a rescue simulation competition environment designed for semi-experienced to highly experienced programmers.
+Erebus is a robot rescue simulation competition environment in which you must develop a controller for a robot to explore a maze  and use sensing methods to find as many 'victims' whilst avoid obstacles and traps.  
 
-It is built on the Webots, a robotic simulation platform designed for a professional use and has been widely used in industry, education and research. Cyberbotics maintains Webots as its main product continuously since 1998. Here is a link to Webots official User Guide.
+It is built on the [Webots](https://cyberbotics.com/), a robotic simulation platform designed for a professional use and has been widely used in industry, education and research. Cyberbotics maintains Webots as its main product continuously since 1998. Here is a link to Webots official User Guide.
 
-From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
+On this site we present documentation as well as tutorials and guides for using the Erebus simulator. 
 
 ## RoboCupJunior 2020 Online Seminars (23rd-27th June)
 
