@@ -25,15 +25,15 @@ H: Harmed victim:   S: Stable victim  U:Unharmed victim
 To identify a victim, the robot must stop for 3 seconds, and send the location and victim type to the game manager
 The robot must be close (1/2 tile away) from the victim
 
-+10/+30 points per victim depending on location
-+10 points for correct identification of type!
--5 points for misidentification 
+* +10/+30 points per victim depending on location
+* +10 points for correct identification of type!
+* -5 points for misidentification 
 
 
 ### Lack of Progress
 Robot falls through hole, or Static location for 20+ seconds. Called by team captain.
 
-**-5 point deduction **
+* -5 point deduction
 
 ###  Exit Bonus
 
