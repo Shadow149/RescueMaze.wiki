@@ -31,8 +31,6 @@ Saturday, June 27rd | Online virtual competition - submit your programs!
 **Please make sure you have signed up [here](https://docs.google.com/forms/d/e/1FAIpQLSdHiR5KOLerGrLBSJc-aTgEII9TvyXThwjIelZONLJVi72EaQ/viewform) to get added to the mailing list, and sign up for the mini-competition at the end of the week.**
 
 
-***
-
 
 ## Support & Assistance
 
