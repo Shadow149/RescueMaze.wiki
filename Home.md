@@ -13,8 +13,8 @@ From this site, you will obtain guides for learning include online meeting and t
 ### When & Where
 These seminars will be held:  Jun 23, 24, 25, and 27, 2020
 
-* **Working with Python. UTC 3pm (4pm UK Local Time)**  [Click here](https://mit.zoom.us/meeting/register/tJcrc-GspjksG9bQpuM-aFVlItkFMvvRVo5I) for access
-* **Working with C/C++ UTC 12am (8pm EST Local Time)** [Click here](https://stormingrobots.zoom.us/meeting/register/tJ0rduCsqzsvH9w2S4P6WAf2NIdR3CqacTQE) for access
+* **Python Webinars. UTC 3pm (4pm UK Local Time)**  [Click here](https://mit.zoom.us/meeting/register/tJcrc-GspjksG9bQpuM-aFVlItkFMvvRVo5I) for access
+* **C/C++ Webinars. UTC 12am (8pm EST Local Time)** [Click here](https://stormingrobots.zoom.us/meeting/register/tJ0rduCsqzsvH9w2S4P6WAf2NIdR3CqacTQE) for access
 
 
 
