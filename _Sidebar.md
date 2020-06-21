@@ -1,4 +1,4 @@
-# My menu
+# Erebus Simulator
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
