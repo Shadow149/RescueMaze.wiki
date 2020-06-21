@@ -5,6 +5,8 @@ It is built on the Webots, a robotic simulation platform designed for a professi
 
 From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
 
+<img align="right" width="100" height="100" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/environment.JPG">
+
 <p align="center">
 <img src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/environment.JPG" width="300">
 <\p>
