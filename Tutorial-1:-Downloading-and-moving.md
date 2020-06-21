@@ -3,10 +3,6 @@ In this seminar we cover how to download and install the software, and how to ge
 ## Seminar Video
 The video will be posted shortly after the tutorial session on Tuesday.
 
-## Exemplar Code
-
-The exemplar code used in the seminar video an be found here.
-
 ## Field 
 The field/environment which accompanies this tutorial can be found here.   We also have a short video showing how to change fields here. 
 
@@ -16,3 +12,83 @@ After working on this seminar, work through the following tasks (of increasing d
 * Generate maps of where you have already explored, to allow for efficient searching 
 
 Remember, for help/advice, or if you want to share ideas, head to discord.
+
+
+## Exemplar Code
+
+The exemplar code used in this tutorial is given here:
+'''
+
+from controller import Robot
+
+timeStep = 32
+max_velocity = 6.28
+
+robot = Robot()
+
+wheel_left = robot.getMotor("left wheel motor")
+wheel_right = robot.getMotor("right wheel motor")
+
+leftSensors = []
+rightSensors = []
+frontSensors = []
+
+frontSensors.append(robot.getDistanceSensor("ps7"))
+frontSensors[0].enable(timeStep)
+frontSensors.append(robot.getDistanceSensor("ps0"))
+frontSensors[1].enable(timeStep)
+
+rightSensors.append(robot.getDistanceSensor("ps1"))
+rightSensors[0].enable(timeStep)
+rightSensors.append(robot.getDistanceSensor("ps2"))
+rightSensors[1].enable(timeStep)
+
+leftSensors.append(robot.getDistanceSensor("ps5"))
+leftSensors[0].enable(timeStep)
+leftSensors.append(robot.getDistanceSensor("ps6"))
+leftSensors[1].enable(timeStep)
+
+#        [left wheel speed, right wheel speed]
+speeds = [max_velocity,max_velocity]
+
+wheel_left.setPosition(float("inf"))
+wheel_right.setPosition(float("inf"))
+
+def turn_right():
+    #set left wheel speed
+    speeds[0] = 0.6 * max_velocity
+    #set right wheel speed
+    speeds[1] = -0.2 * max_velocity
+
+def turn_left():
+    #set left wheel speed
+    speeds[0] = -0.2 * max_velocity
+    #set right wheel speed
+    speeds[1] = 0.6 * max_velocity
+
+def spin():
+    #set left wheel speed
+    speeds[0] = 0.6 * max_velocity
+    #set right wheel speed
+    speeds[1] = -0.6 * max_velocity
+
+while robot.step(timeStep) != -1:
+    speeds[0] = max_velocity
+    speeds[1] = max_velocity
+
+    for i in range(2):
+        #for sensors on the left, either
+        if leftSensors[i].getValue() > 80:
+            turn_right()
+        #for sensors on the right, either
+        elif rightSensors[i].getValue() > 80:
+            turn_left()
+    
+    #for both front sensors
+    if frontSensors[0].getValue() > 80 and frontSensors[1].getValue() > 80:
+        spin()
+
+    wheel_left.setVelocity(speeds[0])
+    wheel_right.setVelocity(speeds[1])
+    
+'''
