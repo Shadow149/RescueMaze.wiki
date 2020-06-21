@@ -4,6 +4,8 @@ In this seminar we cover how to download and install the software, and how to ge
 The video will be posted shortly after the tutorial session on Tuesday.
 
 ## Field 
+
+<img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field1.png">
 The field/environment which accompanies this tutorial can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/day1version1.wbt).   We also have a short video showing how to change fields here. 
 
 ## Tasks/Activities
