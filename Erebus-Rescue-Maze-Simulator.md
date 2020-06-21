@@ -8,12 +8,6 @@ It is built on the Webots, a robotic simulation platform designed for a professi
 
 From this site, you will obtain guides for learning include online meeting and tutorial specific to Erebus.
 
-
-
-<p align="center">
-<img src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/environment.JPG" width="300">
-<\p>
-
 ## RoboCupJunior 2020 Online Seminars (23rd-27th June)
 
 **When**
@@ -23,11 +17,13 @@ Working with Python. UTC 3pm (4pm UK Local Time)  Click here for access
 Working with C/C++ UTC 12am (8pm EST Local Time) Click here for access
 
 
-First Header | Second Header
+Seminar Date | What will be covered
 ------------ | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
-
+Tuesday, June 23rd | Introduction, installation and getting started with basic movement
+Wednesday, June 24rd | Sensing, and victim detection
+Thursday, June 25rd | More advanced naviation & sensing.  **Mini-challenge field released**
+Friday, June 26rd | **No online seminar** work on your programs!
+Saturday, June 27rd | Online virtual competition - submit your programs!
 
 For security reasons, you must register with an email address, after which you will receive a link to access the webinars.  You must also confirm that you are aged 13+. All seminars will also be available on line after the seminar time and can then be viewed at any time.  
 
