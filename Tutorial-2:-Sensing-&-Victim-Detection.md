@@ -10,6 +10,8 @@ The seminar video can be found here.  This will be updated with the q&a from Wed
 <img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid2.PNG?raw=true" width = 450)>
 </a>
 </p>
+
+
 ## Field
 
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field2.png" width =250>
