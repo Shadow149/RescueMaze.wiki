@@ -47,7 +47,7 @@ In the next step in the program, we get the distance sensor readings, stored the
 
 The robot has an number of distance sensors with two front, two left, two right and two backwards (for details about the robot and sensors vist the webots site [here](https://cyberbotics.com/doc/guide/epuck).  The picture here shows the location of these on the robots, and how they are named:
 
-<img align = centre src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/sensors_and_leds.png" width = 400>
+<img align = "center" src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/sensors_and_leds.png" width = 400>
 
 Using these labels (ps0 - ps7) we can append these values to the empty list we created above, and enable them to updated with every timestep in which the simulation updates.  We do this for the two front, left and right sensors.
 
@@ -103,7 +103,7 @@ Here we have the main body of the program
 
 
  The figure below shows the values that you return from the ultrasound sensors - Y-axis is the sensor value (units), X-axis is the distance from the sensor in meters. 
-<img src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/distance_sensor_lookup_table.png" width = 400>
+<img align = "center" src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/distance_sensor_lookup_table.png" width = 400>
 
 
 ``` Python
