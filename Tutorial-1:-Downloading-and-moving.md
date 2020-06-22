@@ -47,7 +47,7 @@ In the next step in the program, we get the distance sensor readings, stored the
 
 The robot has an number of distance sensors with two front, two left, two right and two backwards (for details about the robot and sensors vist the webots site [here](https://cyberbotics.com/doc/guide/epuck).  The picture here shows the location of these on the robots, and how they are named:
 
-<img src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/sensors_and_leds.png" width = 500>
+<img src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/sensors_and_leds.png" width = 400>
 
 Using these labels (ps0 - ps7) we can append these values to the empty list we created above, and enable them to updated with every timestep in which the simulation updates.  We do this for the two front, left and right sensors.
 
@@ -66,7 +66,10 @@ leftSensors.append(robot.getDistanceSensor("ps5"))
 leftSensors[0].enable(timeStep)
 leftSensors.append(robot.getDistanceSensor("ps6"))
 leftSensors[1].enable(timeStep)
+```
 
+
+``` Python
 #        [left wheel speed, right wheel speed]
 speeds = [max_velocity,max_velocity]
 
@@ -74,7 +77,7 @@ wheel_left.setPosition(float("inf"))
 wheel_right.setPosition(float("inf"))
 
 ```
-We setup some functions to control the movement of the robot.
+We setup some functions which we can then call to set the movement of the robot.  In each of these we set the speed of the left and right wheel using the speeds list.
 
 ``` Python
 def turn_right():
@@ -100,7 +103,7 @@ Here we have the main body of the program
 
 
  The figure below shows the values that you return from the ultrasound sensors. 
-<img src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/distance_sensor_lookup_table.png" width = 600>
+<img src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/distance_sensor_lookup_table.png" width = 400>
 
 
 ``` Python
