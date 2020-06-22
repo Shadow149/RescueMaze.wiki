@@ -3,7 +3,7 @@ In this seminar we cover how to download and install the software, and how to ge
 ## Seminar Video
 The video will be posted shortly after the tutorial session on Tuesday.
 
-
+[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/vt5fpE0bzSY)
 
 ## Introducing Your Robot
 <img align = right src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/real_robot.thumbnail.jpg" width =200>
