@@ -18,13 +18,8 @@ In this challenge, the robot is fixed and as Epuc (this is actually a real world
 
 * Left and Right wheels. Can be controlled independently to set the speed
 * Distance Sensors. A number of distance sensors around the robot to detect walls/objects
-* Camera. An RGB camera on the front of the robot to provide visual information 
+* **Camera**. An RGB camera on the front of the robot to provide visual information 
 
-
-
-* Left and Right wheels. Can be controlled independently to set the speed
-* Distance Sensors. A number of distance sensors around the robot to detect walls/objects
-* Camera. An RGB camera on the front of the robot to provide visual information 
 
 
 ## Tasks/Activities
