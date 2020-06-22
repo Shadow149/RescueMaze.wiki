@@ -5,10 +5,11 @@ In this seminar we cover:
 
 ## Seminar Video
 The seminar video can be found here.  This will be updated with the q&a from Wednesday evening.
-<!---
- [![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/vt5fpE0bzSY)
--->
-
+<p align="center">
+<a href = "https://youtu.be/8yeg3zwSqQI">
+<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid2.PNG?raw=true" width = 450)>
+</a>
+</p>
 ## Field
 
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field2.png" width =250>
