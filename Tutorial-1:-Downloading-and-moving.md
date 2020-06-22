@@ -3,7 +3,11 @@ In this seminar we cover how to download and install the software, and how to ge
 ## Seminar Video
 The seminar video can be found below.  This will be updated with the q&a from Tuesday evening.
 
- [![Watch the video](https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid1.PNG?raw=true width = 300)](https://youtu.be/stighxiYKlo)
+<a href = "https://youtu.be/stighxiYKlo">
+<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid1.PNG?raw=true width = 300)>
+</a>
+
+[![Watch the video](https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid1.PNG?raw=true width = 300)](https://youtu.be/stighxiYKlo)
 
 
 ## Introducing Your Robot
