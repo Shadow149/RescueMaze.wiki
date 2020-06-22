@@ -17,7 +17,7 @@ After working on this seminar, work through the following tasks (of increasing d
 * Move along the inner walls of the maze environment/track walls - use the distance sensors to move along a wall and follow it
 * Generate maps of where you have already explored, to allow for efficient searching 
 
-Remember, for help/advice, or if you want to share ideas, head to discord.
+Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
 
 
 ## Exemplar Code
