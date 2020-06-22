@@ -102,7 +102,7 @@ def spin():
 Here we have the main body of the program 
 
 
- The figure below shows the values that you return from the ultrasound sensors. 
+ The figure below shows the values that you return from the ultrasound sensors - Y-axis is the sensor value (units), X-axis is the distance from the sensor in meters. 
 <img src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/distance_sensor_lookup_table.png" width = 400>
 
 
