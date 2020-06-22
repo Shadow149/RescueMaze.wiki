@@ -1,4 +1,7 @@
-In this seminar we cover how to download and install the software, and how to generate a first robot controller to navigate around a maze like environment.
+In this seminar we cover:
+* Using GPS and position sensing
+* Using the camera to detect and identify victims
+* Using the camera to identify swamp and trap areas
 
 ## Seminar Video
 The seminar video can be found here.  This will be updated with the q&a from Wednesday evening.
@@ -26,7 +29,7 @@ Remember, for help/advice, or if you want to share ideas, head to [discord](http
 
 ## Exemplar Code
 
-Below we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code1.py).
+Below we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2.py).
 
 ``` python
 
