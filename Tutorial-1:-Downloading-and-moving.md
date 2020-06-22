@@ -109,7 +109,11 @@ def spin():
 Here we have the main body of the program.  First we setup a while loop that runs whilst the game is running (i.e. for the 8 minutes).  We do this using `while robot.step(timeStep) != -1:` - so while the simulation is running and progressing, this will be true, and hence the while loop will run. 
 
 We then have a number of if statements, that check the different sensors to detect walls or obstacles.  First, we consider the left and right sensors.  There are two of each of the sensors so we loop through these using a for loop with a range of 2 ` for i in range(2):`.  Inside this, we then check to see if the sensors are below 80, and is we then turn the correct way to avoid the wall.  Now, how do we decide what sensor value to use?  The figure below shows the values that you return from the distance sensors - Y-axis is the sensor value (units), X-axis is the distance from the sensor in meters. 
+<p align="center">
 <img align = "center" src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/distance_sensor_lookup_table.png" width = 400>
+<zp
+
+<\p>
 
 As you can see 80 corresponds to around xxx, which is a reasonable choice give the size of the worlds we are considering.
 
