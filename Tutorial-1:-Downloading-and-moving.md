@@ -24,7 +24,7 @@ The field/environment which accompanies this tutorial (and is shown to the right
 <p>
 <p>
 <p>
-We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74"> here </a>. 
+We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
 
 ## Tasks/Activities
