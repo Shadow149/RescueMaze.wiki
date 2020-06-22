@@ -24,7 +24,7 @@ Belwo we step through the example code developed step by step, explaining what i
 
 
 ***
-If you are new to Python, please don't worry, we will try and explain as we go along.  One thing to watch out for is that the spacing/tabbing really matters, so be careful with that.  This are also many useful Python 'cheat' sheets onlinie such as [https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf](this one) to help you.
+If you are new to Python, please don't worry, we will try and explain as we go along.  One thing to watch out for is that the spacing/tabbing really matters, so be careful with that.  This are also many useful Python 'cheat' sheets onlinie such as <a href="https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf"> this one </a> to help you.
 ***
 ### Step-by-Step Introduction of the Code
 
