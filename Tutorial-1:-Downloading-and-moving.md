@@ -4,7 +4,7 @@ In this seminar we cover how to download and install the software, and how to ge
 The seminar video can be found below.  This will be updated with the q&a from Tuesday evening.
 <p align="center">
 <a href = "https://youtu.be/stighxiYKlo">
-<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid1.PNG?raw=true" width = 300)>
+<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid1.PNG?raw=true" width = 450)>
 </a>
 </p>
 
