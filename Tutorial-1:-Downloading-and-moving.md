@@ -16,8 +16,8 @@ We also have a short video showing how to change fields here.
 <img align = right src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/real_robot.thumbnail.jpg" width =200>
 In this challenge, the robot is fixed and as Epuc (this is actually a real world robot!) Your robot has a number of components:
 
-* Left and Right wheels. Can be controlled independently to set the speed
-* Distance Sensors. A number of distance sensors around the robot to detect walls/objects
+* **Left and Right wheels.** Can be controlled independently to set the speed
+* **Distance Sensors.** A number of distance sensors around the robot to detect walls/objects
 * **Camera**. An RGB camera on the front of the robot to provide visual information 
 
 
