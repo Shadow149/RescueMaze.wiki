@@ -6,7 +6,7 @@ The video will be posted shortly after the tutorial session on Tuesday.
 ## Field 
 
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field1.png" width =200>
-The field/environment which accompanies this tutorial can be found <a id="raw-url" href="https://drive.google.com/file/d/1YZqjrugxdUkAQreEey9ReynWBo-b8qi-/view?usp=sharing">downloaded here.</a> 
+The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1YZqjrugxdUkAQreEey9ReynWBo-b8qi-/view?usp=sharing">downloaded here.</a> 
 
 We also have a short video showing how to change fields here. 
 
@@ -20,7 +20,7 @@ Remember, for help/advice, or if you want to share ideas, head to discord.
 
 ## Exemplar Code
 
-Here we step through the example code developed step by step. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code1.py).
+Belwo we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code1.py).
 
 
 ***
