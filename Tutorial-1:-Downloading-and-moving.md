@@ -25,27 +25,31 @@ Here we step through the example code developed step by step. Try and build this
 
 ***
 
-First we initalise the robot and sensors.  We import the controller class as we set the timeStpe and also the maximum velocity of the robot.  We also set create a wheel_left and wheel_right object.  (More details on the API can be found here).
+First we initialise the robot and sensors.  We import the controller class as we set the timestep and also the maximum velocity of the robot.  We also set create a wheel_left and wheel_right object.  (More details on the API can be found [here](https://github.com/Shadow149/RescueMaze/wiki/Abstraction-Layer)).
 
 ``` Python
 from controller import Robot
 
-timeStep = 32
-max_velocity = 6.28
+timeStep = 32            # Set the time step for the simulation
+max_velocity = 6.28      # Set a maximum velocity time constant
 
 robot = Robot()
 
-wheel_left = robot.getMotor("left wheel motor")
-wheel_right = robot.getMotor("right wheel motor")
+wheel_left = robot.getMotor("left wheel motor")   # Create an object to control the left wheel
+wheel_right = robot.getMotor("right wheel motor") # Create an object to control the right wheel
 
-leftSensors = []
-rightSensors = []
-frontSensors = []
+leftSensors = []      # Create an empty list to store the left sensor values 
+rightSensors = []     # Create an empty list to store the right sensor values
+frontSensors = []     # Create an empty list to store the front sensor values
 
 ```
+In the next step in the program, we get the distance sensor readings, stored them in the lists and enable the sensors to  update with ever time step.  
 
-For details about the robot and sensors vist the webots site here. The figure below shows the values that you return from the ultrasound sensors. 
-<img src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/reference/images/infrared.png" width = 600>
+The robot has an number of distance sensors with two front, two left, two right and two backwards (for details about the robot and sensors vist the webots site [here](https://cyberbotics.com/doc/guide/epuck).  The picture here shows the location of these on the robots, and how they are named:
+
+<img src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/sensors_and_leds.png" width = 500>
+
+Using these labels (ps0 - ps7) we can append these values to the empty list we created above, and enable them to updated with every timestep in which the simulation updates.  We do this for the two front, left and right sensors.
 
 ``` Python
 frontSensors.append(robot.getDistanceSensor("ps7"))
@@ -93,6 +97,11 @@ def spin():
 
 ```
 Here we have the main body of the program 
+
+
+ The figure below shows the values that you return from the ultrasound sensors. 
+<img src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/distance_sensor_lookup_table.png" width = 600>
+
 
 ``` Python
 while robot.step(timeStep) != -1:
