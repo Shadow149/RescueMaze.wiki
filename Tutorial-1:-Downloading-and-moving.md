@@ -1,10 +1,10 @@
 In this seminar we cover how to download and install the software, and how to generate a first robot controller to navigate around a maze like environment.
 
 ## Seminar Video
-The seminar video can be found here.  This will be updated with the q&a from Tuesday evening.
-<!---
+The seminar video can be found below.  This will be updated with the q&a from Tuesday evening.
+
  [![Watch the video](https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid1.PNG?raw=true)](https://www.youtube.com/watch?v=stighxiYKlo&t=1420s)
--->
+
 
 ## Introducing Your Robot
 <img align = right src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/real_robot.thumbnail.jpg" width =200>
