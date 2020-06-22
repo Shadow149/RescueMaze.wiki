@@ -20,7 +20,7 @@ In this challenge, the robot is fixed and as Epuc (this is actually a real world
 ## Field
 
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field1.png" width =200>
-The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1YZqjrugxdUkAQreEey9ReynWBo-b8qi-/view?usp=sharing">downloaded here.</a> 
+The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1_SvSJFczGxnr_OfCWiB8iGYwRkC1bd2f/view?usp=sharing">downloaded here.</a> 
 <p>
 <p>
 <p>
