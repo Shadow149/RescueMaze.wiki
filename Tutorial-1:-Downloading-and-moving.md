@@ -51,8 +51,9 @@ frontSensors = []     # Create an empty list to store the front sensor values
 In the next step in the program, we get the distance sensor readings, stored them in the lists and enable the sensors to  update with ever time step.  
 
 The robot has an number of distance sensors with two front, two left, two right and two backwards (for details about the robot and sensors vist the webots site [here](https://cyberbotics.com/doc/guide/epuck).  The picture here shows the location of these on the robots, and how they are named:
-
+<p align="center">
 <img align = center src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/sensors_and_leds.png" width = 400>
+</p>
 
 Using these labels (ps0 - ps7) we can append these values to the empty list we created above, and enable them to updated with every timestep in which the simulation updates.  We do this for the two front, left and right sensors.
 
