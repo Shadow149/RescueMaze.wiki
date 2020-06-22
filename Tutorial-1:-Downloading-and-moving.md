@@ -3,14 +3,7 @@ In this seminar we cover how to download and install the software, and how to ge
 ## Seminar Video
 The video will be posted shortly after the tutorial session on Tuesday.
 
-## Field
 
-<img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field1.png" width =200>
-The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1YZqjrugxdUkAQreEey9ReynWBo-b8qi-/view?usp=sharing">downloaded here.</a> 
-<p>
-<p>
-<p>
-We also have a short video showing how to change fields here. 
 
 ## Introducing Your Robot
 <img align = right src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/real_robot.thumbnail.jpg" width =200>
@@ -20,6 +13,14 @@ In this challenge, the robot is fixed and as Epuc (this is actually a real world
 * **Distance Sensors.** A number of distance sensors around the robot to detect walls/objects
 * **Camera**. An RGB camera on the front of the robot to provide visual information 
 
+## Field
+
+<img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field1.png" width =200>
+The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1YZqjrugxdUkAQreEey9ReynWBo-b8qi-/view?usp=sharing">downloaded here.</a> 
+<p>
+<p>
+<p>
+We also have a short video showing how to change fields here. 
 
 
 ## Tasks/Activities
