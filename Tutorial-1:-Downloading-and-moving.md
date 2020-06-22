@@ -25,7 +25,7 @@ Here we step through the example code developed step by step. Try and build this
 
 ***
 
-First we initalise the robot and sensors
+First we initalise the robot and sensors.  We import the controller class as we set the timeStpe and also the maximum velocity of the robot.  We also set create a wheel_left and wheel_right object.  (More details on the API can be found here).
 
 ``` Python
 from controller import Robot
@@ -42,6 +42,12 @@ leftSensors = []
 rightSensors = []
 frontSensors = []
 
+```
+
+For details about the robot and sensors vist the webots site here. The figure below shows the values that you return from the ultrasound sensors. 
+<img src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/reference/images/infrared.png" width = 600>
+
+``` Python
 frontSensors.append(robot.getDistanceSensor("ps7"))
 frontSensors[0].enable(timeStep)
 frontSensors.append(robot.getDistanceSensor("ps0"))
