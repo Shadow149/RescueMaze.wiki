@@ -99,7 +99,10 @@ def spin():
     speeds[1] = -0.6 * max_velocity
 
 ```
-Here we have the main body of the program 
+Here we have the main body of the program.  First we setup a while loop that runs whilst the game is running (i.e. for the 8 minutes).  We do this using `while robot.step(timeStep) != -1:` - so while the simulation is running and progressing, this will be true, and hence the while loop will run. 
+
+
+At the end of the while loop, the last two commands then take the speeds we have set in the speeds array, and actually set the wheels to these positions using `wheel_left.setVelocity(speeds[0])` and the equivalent for the right.
 
 
  The figure below shows the values that you return from the ultrasound sensors - Y-axis is the sensor value (units), X-axis is the distance from the sensor in meters. 
