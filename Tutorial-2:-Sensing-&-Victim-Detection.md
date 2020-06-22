@@ -30,6 +30,10 @@ Remember, for help/advice, or if you want to share ideas, head to [discord](http
 
 Below we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2.py).
 
+***
+
+### Stepping through the code
+
 ``` python
 
 from controller import Robot
