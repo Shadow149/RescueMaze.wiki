@@ -68,6 +68,7 @@ leftSensors.append(robot.getDistanceSensor("ps6"))
 leftSensors[1].enable(timeStep)
 ```
 
+Next, we create an array in which we set the speeds - we start by initalizing these to the max speed (which we defined at the beginning).  We also set the 'position', we set this to be infinite, as this allows the wheels to turn infinitely, they are not limited by turning a certain amount.
 
 ``` Python
 #        [left wheel speed, right wheel speed]
@@ -101,23 +102,25 @@ def spin():
 ```
 Here we have the main body of the program.  First we setup a while loop that runs whilst the game is running (i.e. for the 8 minutes).  We do this using `while robot.step(timeStep) != -1:` - so while the simulation is running and progressing, this will be true, and hence the while loop will run. 
 
-
-At the end of the while loop, the last two commands then take the speeds we have set in the speeds array, and actually set the wheels to these positions using `wheel_left.setVelocity(speeds[0])` and the equivalent for the right.
-
-
- The figure below shows the values that you return from the ultrasound sensors - Y-axis is the sensor value (units), X-axis is the distance from the sensor in meters. 
+We then have a number of if statements, that check the different sensors to detect walls or obstacles.  First, we consider the left and right sensors.  There are two of each of the sensors so we loop through these using a for loop with a range of 2 ` for i in range(2):`.  Inside this, we then check to see if the sensors are below 80, and is we then turn the correct way to avoid the wall.  Now, how do we decide what sensor value to use?  The figure below shows the values that you return from the distance sensors - Y-axis is the sensor value (units), X-axis is the distance from the sensor in meters. 
 <img align = "center" src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/distance_sensor_lookup_table.png" width = 400>
 
+As you can see 80 corresponds to around xxx, which is a reasonable choice give the size of the worlds we are considering.
+
+Next we also check the two front sensors.  Note, we put this **after** the left and right sensors as this is higher priority - we do not want to crash into walls
+
+At the end of the while loop, the last two commands then take the speeds we have set in the speeds array, and actually set the wheels to these positions using `wheel_left.setVelocity(speeds[0])` and the equivalent for the right.
 
 ``` Python
 while robot.step(timeStep) != -1:
     speeds[0] = max_velocity
     speeds[1] = max_velocity
 
-    for i in range(2):
+    # Check left and right sensors to avoid walls,
+    for i in range(2):                             # Loop through the two sensors for each of the left and right
         #for sensors on the left, either
         if leftSensors[i].getValue() > 80:
-            turn_right()
+            turn_right()                           # We see a wall on the left, so turn right away from the wall
         #for sensors on the right, either
         elif rightSensors[i].getValue() > 80:
             turn_left()
@@ -126,7 +129,7 @@ while robot.step(timeStep) != -1:
     if frontSensors[0].getValue() > 80 and frontSensors[1].getValue() > 80:
         spin()
 
-    wheel_left.setVelocity(speeds[0])
+    wheel_left.setVelocity(speeds[0])              # Send the speed values we have choosen to the robot
     wheel_right.setVelocity(speeds[1])
     
 
