@@ -1,7 +1,7 @@
 In this seminar we cover how to download and install the software, and how to generate a first robot controller to navigate around a maze like environment.
 
 ## Seminar Video
-The seminar video can be found here.  This will be updated with the q&a from Tuesday evening.
+The seminar video can be found here.  This will be updated with the q&a from Wednesday evening.
 <!---
  [![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/vt5fpE0bzSY)
 -->
@@ -13,7 +13,7 @@ The field/environment which accompanies this tutorial (and is shown to the right
 <p>
 <p>
 <p>
-We also have a short video showing how to change fields here. 
+We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
 
 ## Tasks/Activities
