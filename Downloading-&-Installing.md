@@ -8,7 +8,7 @@ There are key components which make up  the simulation system.  These must each 
 3. *Competition Controller* - Custom controller to implement the rules and scoring.
 
 ## Full installation
-1. Install python 3.7 (please make sure it is version 3.7 for windows) (and 3.8 if installing on macOS or linux) 64 bit from the official [website](https://www.python.org/downloads/). Check out this great [installation guide](https://realpython.com/installing-python/) if you need some help! During the install option, please make your python installation is referenced in your PATH (see picture below!)
+1. Install python 3.7 (please make sure it is version 3.7 for windows, and 3.8 if installing on macOS or linux) 64 bit from the official [website](https://www.python.org/downloads/). Check out this great [installation guide](https://realpython.com/installing-python/) if you need some help! During the install option, please make your python installation is referenced in your PATH (see picture below!)
 
 <img align="center" width="300" src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/py.PNG?raw=true">
 
