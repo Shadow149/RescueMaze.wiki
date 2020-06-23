@@ -36,8 +36,7 @@ Remember, for help/advice, or if you want to share ideas, head to [discord](http
 
 ### Upload your code!
 
-When you have worked through your code, please do upload it here! Add a readme describing what the code does.  We want to use this to create a bank of example code, and will also select a couple of examples from each tutorial and will highlight them in the next seminar.
-
+When you have worked through your code, please do upload it [here](https://github.com/jaehughes/RescueMazeExamples)! Add a new folder to the python/c++ examples and add your code.  Add a readme describing what the code does.  We want to use this to create a bank of example code, and will also select a couple of examples from each tutorial and will highlight them in the next seminar.
 
 ## Exemplar Code
 
