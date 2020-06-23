@@ -32,7 +32,7 @@ After working on this seminar, work through the following tasks (of increasing d
 * Alter the program to track around in the side walls of the maze.  To do this think about how you could use the distance sensors from one side of the robot to track along a wall.  You will still need to use the front distance sensors, so think carefully about what order to put you if statements for the different sensors!
 * To search quicker, could you vary the speed depending on how close you are to walls/objects?  Look at using the sensor values to calculate the speed of the wheels.  
 
-Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
+Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.com/invite/6FJxZxk).
 
 ### Upload your code!
 
