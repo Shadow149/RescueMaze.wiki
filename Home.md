@@ -37,7 +37,7 @@ Saturday, June 27rd | Online virtual competition - submit your programs!
 If you need help/assistance (however small!) please do get in touch; there are a number of ways to do this.
 
 * **Discord.** Ask questions, get rapid response and discuss with other participants
-Join: https://discord.gg/3g9bCRc
+Join: https://discord.com/invite/6FJxZxk
 * **RCJ Forum.** Ask questions regarding the rules or infrastructure
 https://junior.forum.robocup.org/
 
