@@ -15,7 +15,25 @@ There are key components which make up  the simulation system.  These must each 
 
 2. Install the latest Webots version (2020a) from their official [website](https://cyberbotics.com/#download). [Official Webots Installation guide](https://cyberbotics.com/doc/guide/installation-procedure)
 3. Download and extract the latest Erebus [Release Build](https://github.com/Shadow149/RescueMaze/releases). 
-3. Run the world.wbt file from `\game\worlds\world.wbt`, opening it in Webots.
+4. Run the world.wbt file from `\game\worlds\world.wbt`, opening it in Webots.
+
+
+***
+## Common problems & Fixes
+
+* **If your Webots screen comes up blank/black. ** Copy and the download,  unzip to a separate folder before opening the world.  It should then work. 
+* **Can't load a controller. **  This most likely means that Python has not been added to the Path correctly.  To adress this:
+1) Check to see if Python is in your path.  Goto Command Prompt --> type PATH.  Your will get some file lcoations returned. Is Python in this?  If not add it using this method: https://datatofish.com/add-python-to-windows-path/
+2) To check this has worked, open a new command prompt windows and type 'python' - python should now open
+3) Now tell Webots where python is.  Open webots --> tools--> prefereces --> python command.  enter 'python' of the same word used in your path. 
+
+Paths are messy and frustrating, and it can take a bit of work to iron out all the issues!
+
+
+
+***
+
+
 
 
 ## Word of warning:
