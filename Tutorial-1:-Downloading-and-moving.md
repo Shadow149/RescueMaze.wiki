@@ -26,13 +26,17 @@ The field/environment which accompanies this tutorial (and is shown to the right
 <p>
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
-
 ## Tasks/Activities
 After working on this seminar, work through the following tasks (of increasing difficulty):
-* Move along the inner walls of the maze environment/track walls - use the distance sensors to move along a wall and follow it
-* Generate maps of where you have already explored, to allow for efficient searching 
+* Investigate different speeds/motions and sensor values - what is the most efficient values for navigating around the maze?
+* Alter the program to track around in the side walls of the maze.  To do this think about how you could use the distance sensors from one side of the robot to track along a wall.  You will still need to use the front distance sensors, so think carefully about what order to put you if statements for the different sensors!
+* To search quicker, could you vary the speed depending on how close you are to walls/objects?  Look at using the sensor values to calculate the speed of the wheels.  
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
+
+### Upload your code!
+
+When you have worked through your code, please do upload it here! Add a readme describing what the code does.  We want to use this to create a bank of example code, and will also select a couple of examples from each tutorial and will highlight them in the next seminar.
 
 
 ## Exemplar Code
