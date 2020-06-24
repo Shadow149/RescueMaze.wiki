@@ -87,7 +87,7 @@ wheel_right = robot.getMotor("right wheel motor")
 ```
 Now, we can also get more sensors.  First, we start with the camera.  If you remember, the camera is on the front of the robot - the details of the camera (from the webots site) are below:
 
-<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/camera.PNG?raw=true" width = 300>
+<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/camera.PNG?raw=true" width = 400>
 
 As we did with the wheels, we 'get the camera' object, and enable the camera with `camera.enable(timeStep)` which sets the camera feed to update with ever time step.  We also enable recognition.  
 
@@ -155,15 +155,19 @@ def sendMessage():
         emitter.send(message)
         messageSent = True
 ``` 
-The next function is used to find when the robot is <0.1 m from the vitim.  We do this using Pythagoras theorum:
-<img src="https://i0.wp.com/pythagoras.nu/wp-content/uploads/2019/03/pythagoras-theorem.png?fit=480%2C352&ssl=1" width = 300>
+The next function is used to find when the robot is <0.1 m from the vitim.  We do this using Pythagoras theorum to find the distance:
+<img src="https://i0.wp.com/pythagoras.nu/wp-content/uploads/2019/03/pythagoras-theorem.png?fit=480%2C352&ssl=1" width = 250>
 
- to find the distance.  The function then returns true if it is within 0.1m.
+The function then returns true if it is within 0.1m.
 
 ``` python
 def nearObject(position):
     return math.sqrt((position[0] ** 2) + (position[2] ** 2)) < 0.10
 
+``` 
+The next function finds all the victims that the camera can see, we do this using the camera.  We look for items which are white, color `[1,1,1]`.  We then append these to a list of victim positions.  We can then use these positions to move to within 0.1m from the victims.
+
+``` python
 def getVisibleVictims():
     #get all objects the camera can see
     objects = camera.getRecognitionObjects()
@@ -176,7 +180,10 @@ def getVisibleVictims():
             victims.append(victim_pos)
 
     return victims
+``` 
+We next have a function which firstly finds visible victims.  Following this, when we are nearObject is true for that victim, we send the message to the controller.
 
+``` python
 def stopAtVictim():
     global messageSent
     #get all the victims the camera can see
@@ -194,6 +201,11 @@ def stopAtVictim():
     if not foundVictim:
         messageSent = False
 
+``` 
+The next function uses the camera - if we see either the trap or swamp color, we move backwards to avoid them.
+
+``` python
+
 def avoidTiles():
     global duration, startTime
     colour = colour_camera.getImage()
@@ -202,7 +214,10 @@ def avoidTiles():
         move_backwards()
         startTime = robot.getTime()
         duration = 2
+``` 
+Now, we have the same movement functions we had in Tutorial 1.
 
+``` python
 
 def move_backwards():
     #set left wheel speed
@@ -234,6 +249,11 @@ def spin():
     #set right wheel speed
     speeds[1] = -0.6 * max_velocity
 
+``` 
+We next move onto the while loop which controls the main program flow
+
+``` python
+
 while robot.step(timeStep) != -1:
     if (robot.getTime() - startTime) < duration:
         pass
@@ -255,6 +275,11 @@ while robot.step(timeStep) != -1:
         #for both front sensors
         if frontSensors[0].getValue() > 80 and frontSensors[1].getValue() > 80:
             spin()
+
+``` 
+now, we add in functions to check to stop at victims, and also to avoid the tiles
+
+``` python
 
         stopAtVictim()
 
