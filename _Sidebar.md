@@ -27,7 +27,7 @@
 [t1]: https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Downloading-and-moving
 [t2]: https://github.com/Shadow149/RescueMaze/wiki/Tutorial-2:-Sensing-&-Victim-Detection
 [t3]: https://github.com/Shadow149/RescueMaze/wiki/Tutorial-3:-Getting-Competition-Ready
-[cpp]: https://github.com/Shadow149/RescueMaze/wiki/C-Cpp-Tutorials
+[cpp]: https://srbots.com/webots.html  
 [abs]: https://github.com/Shadow149/RescueMaze/wiki/Abstraction-Layer
 [co]: https://github.com/Shadow149/RescueMaze/wiki/Competition-Controller
 [gen]: https://github.com/Shadow149/RescueMaze/wiki/Map-Generation
