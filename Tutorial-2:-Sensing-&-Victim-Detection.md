@@ -48,6 +48,10 @@ from controller import Robot
 import math
 import struct
 
+'''
+
+``` python
+
 trap_colour = b'\n\n\n\xff'
 swamp_colour = b'\x12\x1b \xff'
 
