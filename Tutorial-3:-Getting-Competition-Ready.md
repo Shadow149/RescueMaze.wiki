@@ -1,29 +1,24 @@
-Tutorial 3 will be released shortly!
-
-
-
 In this seminar we cover:
-* Using GPS and position sensing
-* Using the camera to detect and identify victims
-* Using the camera to identify swamp and trap areas
+* Detecting heated victims & thermal imaging
+* Exciting from the maze before the time limits finish.
+* Ideas for extending your program further
 
 ## Seminar Video
 The seminar video can be found below (click on the picture).  This will be updated with the q&a from Wednesday evening.
 <p align="center">
-<a href = "https://youtu.be/8yeg3zwSqQI">
-<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid2.PNG?raw=true" width = 450)>
+<a href = "https://youtu.be/ZFzL7mkOXbI">
+<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid3.png?raw=true" width = 450)>
 </a>
 </p>
 
 
 ## Field
 
-<img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field2.png" width =250>
+<img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field3.png" width =250>
 The field/environment which accompanies this tutorial (and is shown to the right) can be Field can be found [here](https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing) 
 This is an example of the full competition field.
 
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
-
 
 ## Tasks/Activities
 After working on this seminar, work through the following tasks (of increasing difficulty):
