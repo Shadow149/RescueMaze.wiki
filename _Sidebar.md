@@ -7,6 +7,7 @@
 * [Downloading & Installation][dow]
 
 ## Tutorials
+* [The Rules][ru]
 * [Tutorial 1: Installation & Basic Movement][t1]
 * [Tutorial 2: Sensing & Victim Detection][t2]
 * [Tutorial 3: Getting 'Competition' Ready][t3]
@@ -32,3 +33,4 @@
 [co]: https://github.com/Shadow149/RescueMaze/wiki/Competition-Controller
 [gen]: https://github.com/Shadow149/RescueMaze/wiki/Map-Generation
 [rob]: https://github.com/Shadow149/RescueMaze/wiki/Robot-Details
+[ru]: https://github.com/Shadow149/RescueMaze/wiki/Rules
