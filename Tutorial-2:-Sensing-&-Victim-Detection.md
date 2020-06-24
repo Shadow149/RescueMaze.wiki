@@ -4,7 +4,7 @@ In this seminar we cover:
 * Using the camera to identify swamp and trap areas
 
 ## Seminar Video
-The seminar video can be found here.  This will be updated with the q&a from Wednesday evening.
+The seminar video can be found below (click on the picture).  This will be updated with the q&a from Wednesday evening.
 <p align="center">
 <a href = "https://youtu.be/8yeg3zwSqQI">
 <img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid2.PNG?raw=true" width = 450)>
@@ -23,7 +23,10 @@ We also have a short video showing how to change fields <a href="https://youtu.b
 
 ## Tasks/Activities
 After working on this seminar, work through the following tasks (of increasing difficulty):
-
+* Ensure you can detect all victims of different types
+* 'Map' the field as you go, generate a 2D array and as you move around, store in this what is at that particular location -  e.g. swamp/trap, so you can then avoid in the future
+* Monitoring the timer, to ensure that you can exit before the end of the 8 minutes
+* Add on detection for the different victim types using vision
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
 
