@@ -42,6 +42,8 @@ Below we step through the example code developed step by step, explaining what i
 
 ### Stepping through the code
 
+First, as in the day 1 tutorial, we start by importing the Robot class. We also import math and struct as these are going to be used in the code.
+
 ``` python
 
 from controller import Robot
@@ -49,7 +51,7 @@ import math
 import struct
 
 ```
-asdf
+In this world we are now dealing with black traps and brown swamps.  To aid detection later we are going to define the color of these.  We do this by converting the color in the binary value, using the  `b'color'` format.
 
 ``` python
 
