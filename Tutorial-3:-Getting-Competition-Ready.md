@@ -20,9 +20,7 @@ To take part in the virtual mini-competition, submit your code here.  The deadli
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field3.png" width =250>
 The field/environment which accompanies this tutorial (and is shown to the right) can be Field can be found <a href="https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing"> here</a>.   
 
-**This field is an example field for the mini-competition!  Although your programs will be tested on an 'unseen' maze field, it will be similar to this.**
-
-This is an example of the full competition field.
+**This field is an example field for the mini-competition!  Although your programs will be tested on an 'unseen' maze field, it will be similar to this.** This is an example of the full competition field.
 
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
@@ -37,7 +35,7 @@ When you have worked through your code, please do upload it here! Add a readme d
 
 ## Exemplar Code
 
-Below we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2.py).
+Below we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code3.py).
 
 ***
 
