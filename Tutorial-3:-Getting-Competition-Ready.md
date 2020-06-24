@@ -11,21 +11,23 @@ The seminar video can be found below (click on the picture).  This will be updat
 </a>
 </p>
 
+## Submit your program for the mini-challenge!
+
+To take part in the virtual mini-competition, submit your code here.  The deadline for code submission is by Friday 26th, midnight, anywhere on earth.
 
 ## Field
 
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field3.png" width =250>
-The field/environment which accompanies this tutorial (and is shown to the right) can be Field can be found <a href="https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing"> here</a>. 
+The field/environment which accompanies this tutorial (and is shown to the right) can be Field can be found <a href="https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing"> here</a>.   
+
+**This field is an example field for the mini-competition!  Although your programs will be tested on an 'unseen' maze field, it will be similar to this.**
+
 This is an example of the full competition field.
 
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
 ## Tasks/Activities
 After working on this seminar, work through the following tasks (of increasing difficulty):
-* Ensure you can detect all victims of different types
-* 'Map' the field as you go, generate a 2D array and as you move around, store in this what is at that particular location -  e.g. swamp/trap, so you can then avoid in the future
-* Monitoring the timer, to ensure that you can exit before the end of the 8 minutes
-* Add on detection for the different victim types using vision
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
 
