@@ -139,12 +139,14 @@ wheel_left.setPosition(float("inf"))
 wheel_right.setPosition(float("inf"))
 
 ``` 
+Now we have established sensors.  We start setting up some functions which we will later call.  The first is to send messages between the robot and the controller.  We need this for the robot to score points! the robot must send a message to the controller with the victim type and location to the controller to indicate that a 'victim' has been found.
+
+In this function - we get the position using the gps `gps.getValues()`.  We also ensure messageSent (which we established close to the beginning) is a global variable.  We make sure that messageSent is not true (i.e. not already sending a message), and then we send a message.  Messages must be sent using a certain order: [robot type, position x cm, position z cm, victim type].  We package this in a 'struct'.  Inside this `struct.pack()` we first identify the format of the variables we are sending `'i i i c'`  this corresponds to sending an [integer integer integer character].  This is then followed with the actual values: `0, int(position[0] * 100), int(position[2] * 100), b'H'`.
+ 
 
 ``` python
-
-
 def sendMessage():
-    global messageSent
+    global messageSent              # Establish messageSent as a global variable
     position = gps.getValues()
 
     if not messageSent:
@@ -153,7 +155,9 @@ def sendMessage():
         emitter.send(message)
         messageSent = True
 
+``` 
 
+``` python
 def nearObject(position):
     return math.sqrt((position[0] ** 2) + (position[2] ** 2)) < 0.10
 
