@@ -58,23 +58,48 @@ In this world we are now dealing with black traps and brown swamps.  To aid dete
 trap_colour = b'\n\n\n\xff'
 swamp_colour = b'\x12\x1b \xff'
 
+```
+As previously we need to set the timeStep (must be a multiple of 16), and also the upper bound on velocity.
+
+``` python
 timeStep = 32
 max_velocity = 6.28
 
+```
+We also now setup some variables which are going to help us monitor how long we have running, and also to help send a message to the controller, we will come back to these later.
+
+``` python
 messageSent = False
 
 startTime = 0
 duration = 0
+
+```
+Again, we initalize the robot, and 'add' objects for the wheels
+
+``` python
 
 robot = Robot()
 
 wheel_left = robot.getMotor("left wheel motor")
 wheel_right = robot.getMotor("right wheel motor")
 
+```
+Now, we can also get more sensors.  First, we start with the camera.  If you remember, the camera is on the front of the robot - the details of the camera (from the webots site) are below:
+
+<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/camera.PNG?raw=true" width = 300>
+
+As we did with the wheels, we 'get the camera' object, and enable the camera with `camera.enable(timeStep)` which sets the camera feed to update with ever time step.  We also enable recognition.  
+
+``` python
+
 camera = robot.getCamera("camera")
 camera.enable(timeStep)
 camera.recognitionEnable(timeStep)
 
+```
+We now do the same procedure or 'adding' the different sensors and enabling them.  We do this firstly for the color_sensor, and then the emitter and finally the GPS.  
+``` python
 colour_camera = robot.getCamera("colour_sensor")
 colour_camera.enable(timeStep)
 
@@ -82,6 +107,11 @@ emitter = robot.getEmitter("emitter")
 
 gps = robot.getGPS("gps")
 gps.enable(timeStep)
+
+``` 
+Now, as in tutorial 1, we add all the distance sensors, and add these to arrays which include the sensors readings.
+
+``` python
 
 leftSensors = []
 rightSensors = []
@@ -107,6 +137,11 @@ speeds = [max_velocity,max_velocity]
 
 wheel_left.setPosition(float("inf"))
 wheel_right.setPosition(float("inf"))
+
+``` 
+
+``` python
+
 
 def sendMessage():
     global messageSent
