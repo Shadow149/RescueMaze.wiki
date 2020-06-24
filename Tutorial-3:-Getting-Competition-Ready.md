@@ -1,6 +1,6 @@
 Tutorial 3 will be released shortly!
 
-Field can be found [here](https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing)
+
 
 In this seminar we cover:
 * Using GPS and position sensing
@@ -19,8 +19,8 @@ The seminar video can be found below (click on the picture).  This will be updat
 ## Field
 
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field2.png" width =250>
-The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1W65XPEa7GAFh6r1nARoKkZ4zgnha56gd/view?usp=sharing">downloaded here.</a> 
-This new field now includes victims in addition to having the brown 'swamp' area where speed is reduced, and also having the black 'trap hole' areas.  
+The field/environment which accompanies this tutorial (and is shown to the right) can be Field can be found [here](https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing) 
+This is an example of the full competition field.
 
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
