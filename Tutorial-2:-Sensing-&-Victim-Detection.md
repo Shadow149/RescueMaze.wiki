@@ -154,8 +154,11 @@ def sendMessage():
         message = struct.pack('i i i c', 0, int(position[0] * 100), int(position[2] * 100), b'H')
         emitter.send(message)
         messageSent = True
-
 ``` 
+The next function is used to find when the robot is <0.1 m from the vitim.  We do this using Pythagoras theorum:
+<img src="https://i0.wp.com/pythagoras.nu/wp-content/uploads/2019/03/pythagoras-theorem.png?fit=480%2C352&ssl=1" width = 300>
+
+ to find the distance.  The function then returns true if it is within 0.1m.
 
 ``` python
 def nearObject(position):
