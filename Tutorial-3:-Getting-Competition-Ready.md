@@ -27,7 +27,7 @@ The field/environment which accompanies this tutorial (and is shown to the right
 
 
 **Mini-Competition Practise Field**
-**This field is an example field for the mini-competition!  Although your programs will be tested on an 'unseen' maze field, it will be similar to this.** This is an example of the full competition field.  Test and develop your program on this field!
+**<a href="https://drive.google.com/file/d/1XQSQkT_eJEtorTqL7o9LaiwJgvl_7nbA/view?usp=sharing">This field</a> is an example field for the mini-competition!  Although your programs will be tested on an 'unseen' maze field, it will be similar to this.** This is an example of the full competition field.  Test and develop your program on this field!
 
 **How to Change Fields**
 
