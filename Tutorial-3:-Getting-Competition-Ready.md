@@ -40,8 +40,11 @@ The field/environment which accompanies this tutorial (and is shown to the right
 
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
-## Tasks/Activities
-After working on this seminar, work through the following tasks (of increasing difficulty):
+## Progressing your code further
+
+After working through this tutorial, there are many way of improving your program.  We suggest some different approaches to investigate and think about.
+
+
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
 
@@ -52,15 +55,18 @@ Below we step through the example code developed step by step, explaining what i
 ***
 
 ### Stepping through the code
-
+As before we import all the modules we need.
 ``` python
 from controller import Robot
 import math
 import struct
-
+```
+We also now include the color of the green exit tile
+``` python
 trap_colour = b'\n\n\n\xff'
 swamp_colour = b'\x12\x1b \xff'
 exit_colour = b'\x10\xb8\x10\xff'
+
 
 timeStep = 32
 max_velocity = 6.28
@@ -87,11 +93,19 @@ emitter = robot.getEmitter("emitter")
 gps = robot.getGPS("gps")
 gps.enable(timeStep)
 
+```
+We are starting to work with heated victims, so we add heat sensors for the left and right, and enable these to update ever time step.
+``` python
+
 left_heat_sensor = robot.getLightSensor("left_heat_sensor")
 right_heat_sensor = robot.getLightSensor("right_heat_sensor")
 
 left_heat_sensor.enable(timeStep)
 right_heat_sensor.enable(timeStep)
+
+```
+As before we now add all the distance sensors and set them to update.
+``` python
 
 leftSensors = []
 rightSensors = []
@@ -118,11 +132,20 @@ speeds = [max_velocity,max_velocity]
 wheel_left.setPosition(float("inf"))
 wheel_right.setPosition(float("inf"))
 
+```
+We want to be able to monitor the duration the program has been running, so we record the time the program started.
+``` python
+
 program_start = robot.getTime()
 
+
+```
+We create a function to send messages - this takes in 4 different variables which will be `(robot_type, v1, v2, v3)` and sends the command to the controller. We can then use this function for victim ID and exciting the game
+``` python
 def sendMessage(robot_type, v1, v2, v3):
     message = struct.pack('i i i c', robot_type, v1, v2, v3)
     emitter.send(message)
+
 
 def sendVictimMessage():
     global messageSent
@@ -132,6 +155,10 @@ def sendVictimMessage():
         #robot type, position x cm, position z cm, victim type
         sendMessage(0, int(position[0] * 100), int(position[2] * 100), b'H')
         messageSent = True
+
+```
+We create a function to use Pythagorus to determine the distance the robot is from a position `[x,y]` which is passed to the robot.  We use this to determine how far away we are from objects or victims.
+``` python
 
 def getObjectDistance(position):
     return math.sqrt((position[0] ** 2) + (position[2] ** 2))
@@ -154,6 +181,10 @@ def getVisibleVictims():
 
     return victims
 
+```
+We add in a function to stop at heated victims and send the command to the controller.  We set the 'temperature' threshold as 32 for detecting the heated victims.  Note the attenuation is quite high, so you must be quite near the victim to detect this temperature increase.
+``` python
+
 def stopAtHeatedVictim():
     global messageSent
     
@@ -162,6 +193,10 @@ def stopAtHeatedVictim():
         sendVictimMessage()
     else:
         messageSent = False
+
+```
+In the following function, we navigate towards a victim that we can see - for example if the victim is off to one side of the screen.  To do this - we find where the victim is in the camera frame, and find out if it is towards the right or left, and then turn the appropiate way to move towards it.
+``` python
 
 def turnToVictim(victim):
     # [x,y]
@@ -178,6 +213,9 @@ def turnToVictim(victim):
     else:
         turn_left_to_victim()
 
+```
+In some cases, we can see multiple victims. So, we need to choose which to do to, by identifying the closest and heading there first.  We do this by implementing a simple list sorting algorithmn.
+``` python
 
 def getClosestVictim(victims):
     shortestDistance = 999
@@ -190,6 +228,10 @@ def getClosestVictim(victims):
             closestVictim = victim
 
     return closestVictim
+
+```
+Here, we choose to stop at the closets victim, using the `getClosestVictim` function to find the closest victim to approach first. 
+``` python
 
 def stopAtVictim():
     global messageSent
@@ -212,6 +254,10 @@ def stopAtVictim():
     if not foundVictim:
         messageSent = False
 
+```
+Next we have a function to avoid the tiles + swamp
+``` python
+
 def avoidTiles():
     global duration, startTime
     colour = colour_camera.getImage()
@@ -220,6 +266,10 @@ def avoidTiles():
         move_backwards()
         startTime = robot.getTime()
         duration = 2
+
+```
+We create a number of functions which set various directions of movement to allow us to respond to seeing a victim etc.
+``` python
 
 def turn_right_to_victim():
     #set left wheel speed
@@ -263,6 +313,10 @@ def spin():
     #set right wheel speed
     speeds[1] = -0.6 * max_velocity
 
+```
+We now start the while, which runs the logical flow of the program
+``` python
+
 while robot.step(timeStep) != -1:
     if (robot.getTime() - startTime) < duration:
         pass
@@ -285,12 +339,20 @@ while robot.step(timeStep) != -1:
         if frontSensors[0].getValue() > 80 and frontSensors[1].getValue() > 80:
             spin()
 
+```
+In this while loop, we add in the functions to stop at the victim and the heated victim
+``` python
+
         stopAtVictim()
         stopAtHeatedVictim()
 
         avoidTiles()
 
-        if (robot.getTime() - program_start) > 20:
+```
+This if loop is used to exit the maze.  First, we find out how long the controller has been running using `robot.getTime() - program_start` if this is greater than 6 minutes `6*60` we then start looking for the exit color. If the camera sees this color, we are then on the exit tile, so we can send the message to the controller using ` sendMessage(0,0,0,b'E')` where we set the last caracter of the message of `E`. 
+``` python
+
+        if (robot.getTime() - program_start) > (6*60):
             if colour_camera.getImage() == exit_colour:
                 sendMessage(0,0,0,b'E')
 
