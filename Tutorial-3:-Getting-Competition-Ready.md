@@ -44,6 +44,18 @@ We also have a short video showing how to change fields <a href="https://youtu.b
 
 After working through this tutorial, there are many way of improving your program.  We suggest some different approaches to investigate and think about.
 
+**'Manual' Optimization**
+
+* Optimize speed/turning/motion to explore as much of the maze as possible
+* Tracking along inner floating walls (floating wall victims score higher!)
+* Speed up where around empty areas
+
+**'Manual' Optimization**
+
+* Optimize speed/turning/motion to explore as much of the maze as possible
+* Tracking along inner floating walls (floating wall victims score higher!)
+* Speed up where around empty areas
+
 
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
