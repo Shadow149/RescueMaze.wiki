@@ -22,7 +22,7 @@ The seminar video can be found below (click on the picture).  This will be updat
 
 **Tutorial 3 Field**
 
-<img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field3.png" width =250>
+<img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/comp2.png" width =250>
 The field/environment which accompanies this tutorial (and is shown to the right) can be Field can be found <a href="https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing"> here</a>.   
 
 
