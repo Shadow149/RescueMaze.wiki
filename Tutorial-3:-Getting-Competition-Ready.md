@@ -29,10 +29,6 @@ After working on this seminar, work through the following tasks (of increasing d
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
 
-### Upload your code!
-
-When you have worked through your code, please do upload it here! Add a readme describing what the code does.  We want to use this to create a bank of example code, and will also select a couple of examples from each tutorial and will highlight them in the next seminar.
-
 ## Exemplar Code
 
 Below we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code3.py).
