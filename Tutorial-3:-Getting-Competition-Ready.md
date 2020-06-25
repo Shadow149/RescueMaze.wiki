@@ -5,7 +5,7 @@ In this seminar we cover:
 
 ## Submit your program for the mini-challenge!
 
-To take part in the virtual mini-competition, [submit your code here.](https://forms.gle/RXD5wWmtV8hT5xUv6)  **The deadline for code submission is by Friday 26th, midnight, anywhere on earth.** This will be on an 'unseen' field, but it will be similar to the field given below - so test and develop using the field given below.
+To take part in the virtual mini-competition, [submit your code here.](https://forms.gle/RXD5wWmtV8hT5xUv6)  **The deadline for code submission is by Friday 26th, midnight, anywhere on earth.** This will be on an 'unseen' field, but it will be similar to the practise competition field given below - so test and develop using the field given below.
 
 **The results will be released on Saturday @4pm UK Time**
 
@@ -20,10 +20,16 @@ The seminar video can be found below (click on the picture).  This will be updat
 
 ## Field
 
+**Tutorial 3 Field**
+
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field3.png" width =250>
 The field/environment which accompanies this tutorial (and is shown to the right) can be Field can be found <a href="https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing"> here</a>.   
 
-**This field is an example field for the mini-competition!  Although your programs will be tested on an 'unseen' maze field, it will be similar to this.** This is an example of the full competition field.
+
+**Mini-Competition Practise Field**
+**This field is an example field for the mini-competition!  Although your programs will be tested on an 'unseen' maze field, it will be similar to this.** This is an example of the full competition field.  Test and develop your program on this field!
+
+**How to Change Fields**
 
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
