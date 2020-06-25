@@ -5,7 +5,7 @@ In this seminar we cover:
 
 ## Submit your program for the mini-challenge!
 
-To take part in the virtual mini-competition, [submit your code here.](https://forms.gle/RXD5wWmtV8hT5xUv6)  The deadline for code submission is by Friday 26th, midnight, anywhere on earth.  This will be on an 'unseen' field, but it will be similar to the field given below - so test and develop using the field given below.
+To take part in the virtual mini-competition, [submit your code here.](https://forms.gle/RXD5wWmtV8hT5xUv6)  **The deadline for code submission is by Friday 26th, midnight, anywhere on earth. ** This will be on an 'unseen' field, but it will be similar to the field given below - so test and develop using the field given below.
 
 ## Seminar Video
 The seminar video can be found below (click on the picture).  This will be updated with the q&a from Wednesday evening.
