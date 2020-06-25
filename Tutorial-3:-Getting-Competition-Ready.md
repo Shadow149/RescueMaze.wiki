@@ -27,7 +27,7 @@ The seminar video can be found below (click on the picture).  This will be updat
 The field/environment which accompanies this tutorial (and is shown to the right) can be Field can be found <a href="https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing"> here</a>.   
 
 
-
+<p>
 **Mini-Competition Practise Field**
 
 
