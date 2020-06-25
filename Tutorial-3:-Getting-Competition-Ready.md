@@ -48,13 +48,26 @@ After working through this tutorial, there are many way of improving your progra
 
 * Optimize speed/turning/motion to explore as much of the maze as possible
 * Tracking along inner floating walls (floating wall victims score higher!)
-* Speed up where around empty areas
+* Speed up where around empty areas to maximise area covered
+* Navigate towards heated victims in the same way as non-heated
+* Use the GPS values to record the location of the exit and help navigate home
 
-**'Manual' Optimization**
 
-* Optimize speed/turning/motion to explore as much of the maze as possible
-* Tracking along inner floating walls (floating wall victims score higher!)
-* Speed up where around empty areas
+**Advanced Sensing**
+
+* Computer Vision for victim type (detecting letters).  To do this, look at using OpenCV with Python --> There are many different approaches for doing this, such as [this approach](https://www.pyimagesearch.com/2018/08/20/opencv-text-detection-east-text-detector/). 
+* Use the gyroscope for more robust navigation - another sensor you can expose the gryoscope.  This can be used for identifying the direction of heading etc. Investigate how this could aim navigation
+
+**Mapping & Search Algorithmns**
+
+* Use the GPS to record where you have been, and encourage searching new location
+* Use the GPS to generate an map – a 2D array - which contains the location of swamps/traps/walls you detect
+Once you can generate maps you can look at search algorithmns, including:
+* Breadth/depth first search algorithms
+* A* search algorithm
+
+
+
 
 
 
