@@ -28,7 +28,7 @@ After working on this seminar, work through the following tasks (of increasing d
 * Monitoring the timer, to ensure that you can exit before the end of the 8 minutes
 * Add on detection for the different victim types using vision
 
-Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
+Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.com/invite/6FJxZxk).
 
 ### Upload your code!
 
