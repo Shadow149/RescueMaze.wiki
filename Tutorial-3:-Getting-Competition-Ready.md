@@ -71,7 +71,7 @@ Once you can generate maps you can look at search algorithmns, including:
 
 
 
-Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.gg/3g9bCRc).
+Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.com/invite/6FJxZxk).
 
 ## Exemplar Code
 
