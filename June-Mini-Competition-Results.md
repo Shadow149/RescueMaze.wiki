@@ -1,5 +1,11 @@
 ## Congratulations to all teams who took part!
 
+Thank you, and congratulations to everyone who took part this week!  Going forwards:
+* Join us for the full competition in September!  Make sure you have joined the mailing lists
+* Please complete the feedback/next steps [here](https://forms.gle/BtWihgMdqeymrxnRA).  Help us make the platform better.  
+* Continue to work on your developing your controllers.
+
+
 ## View the results session and video here:
 
 <p align="center">
@@ -26,11 +32,5 @@ SimBots| 160
 Maze 2.2|70
 
 **The Techanical Comendation Award is given to: ITTA Salta 1**
-
-## Next Steps
-
-* Join us for the full competition in September!  Make sure you have joined the mailing lists
-* Please complete the feedback/next steps form.  Help us make the platform better.  
-* Continue to work on your developing your controllers.
 
 
