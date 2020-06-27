@@ -24,16 +24,16 @@ https://www.youtube.com/watch?v=cb8OAhZBvX4
 
 <p align="center">
 
-Team | Score
+Ranking | Team | Score
 ---------------------------- | -------------------------
-Peter Lillistone | 370
-Joe Bartlet |	370
-RoBots | 280
-CBR Rescue | 280
-We(b)Rescue |265
-ITTA Salta 1 | 180
-SimBots| 160
-Maze 2.2|70
+1st | Peter Lillistone | 370
+1st |  Joe Bartlet |	370
+2rd |RoBots | 280
+2rd |CBR Rescue | 280
+3rd |We(b)Rescue |265
+4th |ITTA Salta 1 | 180
+5th| SimBots| 160
+6th |Maze 2.2|70
 
 </p>
 
