@@ -20,6 +20,10 @@ https://www.youtube.com/watch?v=cb8OAhZBvX4
 
 ## Rankings & Awards
 
+**The Techanical Comendation Award is given to: ITTA Salta 1**
+
+<p align="center">
+
 Team | Score
 ---------------------------- | -------------------------
 Peter Lillistone | 370
@@ -31,6 +35,5 @@ ITTA Salta 1 | 180
 SimBots| 160
 Maze 2.2|70
 
-**The Techanical Comendation Award is given to: ITTA Salta 1**
-
+</p>
 
