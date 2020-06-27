@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href = "https://www.youtube.com/watch?v=cb8OAhZBvX4">
-<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid1.PNG?raw=true" width = 450)>
+<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/minicomp.PNG?raw=true" width = 450)>
 </a>
 </p>
 
