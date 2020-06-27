@@ -25,7 +25,7 @@ https://www.youtube.com/watch?v=cb8OAhZBvX4
 <p align="center">
 
 Ranking | Team | Score
----------------------------- | -------------------------
+--------------|---------------------------- | -------------------------
 1st | Peter Lillistone | 370
 1st |  Joe Bartlet |	370
 2rd |RoBots | 280
