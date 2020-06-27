@@ -9,13 +9,10 @@ Thank you, and congratulations to everyone who took part this week!  Going forwa
 ## View the results session and video here:
 
 <p align="center">
-<a href = "https://www.youtube.com/watch?v=cb8OAhZBvX4">
+<a href = "https://youtu.be/cb8OAhZBvX4?t=71">
 <img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/minicomp.PNG?raw=true" width = 450)>
 </a>
 </p>
-
-https://www.youtube.com/watch?v=cb8OAhZBvX4
-
 
 
 ## Rankings & Awards
