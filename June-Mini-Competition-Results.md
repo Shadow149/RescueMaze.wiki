@@ -2,6 +2,8 @@
 
 ## View the results session and video here:
 
+https://www.youtube.com/watch?v=cb8OAhZBvX4
+
 
 
 ## Rankings & Awards
