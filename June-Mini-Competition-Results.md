@@ -1,6 +1,6 @@
 ## Congratulations to all teams who took part!
 
-## View the results session here:
+## View the results session and video here:
 
 
 
@@ -16,6 +16,8 @@ We(b)Rescue |265
 ITTA Salta 1 | 180
 SimBots| 160
 Maze 2.2|70
+
+**The Techanical Comendation Award is given to: ITTA Salta 1**
 
 ## Next Steps
 
