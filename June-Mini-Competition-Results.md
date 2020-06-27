@@ -5,8 +5,9 @@
 
 
 ## Rankings & Awards
+<p align = "center">
 Team | Score
------------------- | ------------------
+---------------------------- | -------------------------
 Peter Lillistone | 370
 Joe Bartlet |	370
 RoBots | 280
@@ -15,7 +16,7 @@ We(b)Rescue |265
 ITTA Salta 1 | 180
 SimBots| 160
 Maze 2.2|70
-
+</p>
 
 ## Next Steps
 
