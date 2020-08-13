@@ -8,6 +8,12 @@ It is built on the [Webots](https://cyberbotics.com/), a robotic simulation plat
 
 On this site we present documentation as well as tutorials and guides for using the Erebus simulator. 
 
+## Latest Release
+
+The latest release can be found here.  This was updated on 13th August 2020 and superseeds any previous version.  This can be downloaded and installed on top of previous versions.
+
+
+
 ## RoboCupJunior 2020 Online Seminars (23rd-27th June)
 
 ### When & Where
