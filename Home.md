@@ -7,17 +7,15 @@ Erebus is a robot rescue simulation competition environment in which you must de
 It is built on the [Webots](https://cyberbotics.com/), a robotic simulation platform designed for a professional use and has been widely used in industry, education and research. Cyberbotics maintains Webots as its main product continuously since 1998. Here is a link to [Webots official User Guide.](https://cyberbotics.com/doc/guide/index).
 
 On this site we present documentation as well as tutorials and guides for using the Erebus simulator. 
-
-## Latest Release
-
-The latest release can be found here.  This was updated on 13th August 2020 and superseeds any previous version.  This can be downloaded and installed on top of previous versions.
+** The latest release can be found here.  This was updated on 13th August 2020 and superseeds any previous version.  This can be downloaded and installed on top of previous versions. **
 
 ## September 2020 International Online Competition (September 2020)
 
 We will be hosting the first international, online competition in September 2020.  Teams should work on their programs, and then submit these to be test against others around the world on an unseen map. 
-* The competition will be held, and shown online on *September xxth*
-* The deadline for submitting your programs is *September xxth*. This is a hard deadline so make sure you get your programs in on time!
-* To provide us with an indication of numbers please register your interest here. 
+
+* The competition will be held, and shown online on *4/10/20 12:00:00 UTC*
+* The deadline for submitting your programs is *25/9/20 23:59:59 UTC*. This is a hard deadline so make sure you get your programs in on time!
+* To provide us with an indication of numbers please register your interest here.  Deadline: 18/9/20 23:59:59 UTC
 
 Any questions, please get in touch!
 
