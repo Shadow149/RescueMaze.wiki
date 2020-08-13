@@ -12,7 +12,14 @@ On this site we present documentation as well as tutorials and guides for using 
 
 The latest release can be found here.  This was updated on 13th August 2020 and superseeds any previous version.  This can be downloaded and installed on top of previous versions.
 
-## ROboCupJunior 2020 International Online Competition (September 2020)
+## September 2020 International Online Competition (September 2020)
+
+We will be hosting the first international, online competition in September 2020.  Teams should work on their programs, and then submit these to be test against others around the world on an unseen map. 
+* The competition will be held, and shown online on *September xxth*
+* The deadline for submitting your programs is *September xxth*. This is a hard deadline so make sure you get your programs in on time!
+* To provide us with an indication of numbers please register your interest here. 
+
+Any questions, please get in touch!
 
 ## Tutorials and Getting Started 
 
