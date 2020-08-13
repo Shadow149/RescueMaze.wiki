@@ -19,9 +19,7 @@ Competition Date, will be streamed online | 4/10/20 12:00:00 UTC
 Deadline for submitting your programs | 25/9/20 23:59:59 UTC
 Completion of registration of interest | 18/9/20 23:59:59 UTC
 
-*Please do try to fill in the registration of interest for if you can, although we will of course accept entries if you miss this deadline.*
-
-Any questions, please get in touch!
+*Please do try to fill in the registration of interest for if you can, although we will of course accept entries if you miss this deadline.* Any questions, please get in touch!
 
 ## Tutorials and Getting Started 
 
