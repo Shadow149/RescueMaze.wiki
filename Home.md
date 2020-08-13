@@ -9,7 +9,7 @@ On this site we present documentation as well as tutorials and guides for using 
 
 **The latest release can be found [here](https://github.com/Shadow149/RescueMaze/releases).  This was updated on 13th August 2020 and superseeds any previous version.  This can be downloaded and installed on top of previous versions.**
 
-## September 2020 International Online Competition (September 2020)
+## September 2020 International Online Competition 
 
 We will be hosting the first international, online competition in September 2020.  Teams should work on their programs, and then submit these to be test against others around the world on an unseen map. 
 
