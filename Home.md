@@ -15,11 +15,11 @@ We will be hosting the first international, online competition in September 2020
 
 Action| Deadline
 ------------------ | ------------------
-Competition Date, will be streamed online | 4/10/20 12:00:00 UTC
-Deadline for submitting your programs | 25/9/20 23:59:59 UTC
-Completion of registration of interest [here](https://docs.google.com/forms/d/e/1FAIpQLScqE_v_SgR56uP73uFLA5oOVd4UaLBmkps9dlh1VKwuMG39gw/viewform) | 18/9/20 23:59:59 UTC
+Competition Date, will be streamed online | 4th October 2020 12:00:00 UTC
+Deadline for submitting your programs | 25th September 2020 23:59:59 UTC
+Completion of registration of interest [here](https://docs.google.com/forms/d/e/1FAIpQLScqE_v_SgR56uP73uFLA5oOVd4UaLBmkps9dlh1VKwuMG39gw/viewform) | 18th September 2020 23:59:59 UTC
 
-*Please do try to fill in the registration of interest for if you can, although we will of course accept entries if you miss this deadline.* Any questions, please get in touch!
+*Please do try to fill in the [registration of interest form](https://docs.google.com/forms/d/e/1FAIpQLScqE_v_SgR56uP73uFLA5oOVd4UaLBmkps9dlh1VKwuMG39gw/viewform) if you can, although we will of course accept entries if you miss this deadline.* Any questions, please get in touch!
 
 ## Tutorials and Getting Started 
 
