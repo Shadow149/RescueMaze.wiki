@@ -22,8 +22,9 @@ In this challenge, the robot is fixed and as Epuc (this is actually a real world
 
 ## Field
 
-<img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field1.png" width =200>
-The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1HvrF1O_p7wpD4SApD3A_gSHMyiOO5bac/preview">downloaded here.</a>  (N.B.: The image does not match the tutorial video, since the tutorial video is from a previous release, but in essence the controls are the same)
+![image](https://drive.google.com/uc?id=1HvrF1O_p7wpD4SApD3A_gSHMyiOO5bac)
+
+The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1_SvSJFczGxnr_OfCWiB8iGYwRkC1bd2f/view?usp=sharing">downloaded here.</a>  (N.B.: The image does not match the tutorial video, since the tutorial video is from a previous release, but in essence the controls are the same)
 <p>
 <p>
 <p>
@@ -73,9 +74,12 @@ frontSensors = []     # Create an empty list to store the front sensor values
 In the next step in the program, we get the distance sensor readings, stored them in the lists and enable the sensors to  update with ever time step.  
 
 The robot has a number of distance sensors with two front, two left, two right and two backwards (for details about the robot and sensors visit the Webots site [here](https://cyberbotics.com/doc/guide/epuck).  The picture here shows the location of these on the robots, and how they are named:
+<!---
 <p align="center">
 <img align = center src="https://drive.google.com/file/d/1zddOYcrO9hPP32xta5EkrG4jXZPY79N3/preview" width = 400>
 </p>
+--->
+![image](https://drive.google.com/uc?id=1zddOYcrO9hPP32xta5EkrG4jXZPY79N3)
 
 Using these labels (ps0 - ps7) we can append these values to the empty list we created above, and enable them to updated with every timestep in which the simulation updates.  We do this for the two front, left and right sensors.
 
