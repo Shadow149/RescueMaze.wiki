@@ -18,14 +18,14 @@ Robots must search a maze like world with edge and middle 'floating walls' to fi
 
 ### Victims
 
-# Visual victims
+#### Visual victims
 These victims are images of “H”, “S”, or “U” which are placed on walls to be detected by the robot. 
 
 <img  width="300" src="https://github.com/Shadow149/RescueMaze/raw/master/docs/images/rules3.png">
 
 H: Harmed victim:   S: Stable victim  U:Unharmed victim 
 
-# Heated victims
+#### Heated victims
 Heated victims are heat sources mimicked by a red light placed on walls to be detected by the robot.
 
 To identify a victim, the robot must stop for 3 seconds, and send the location and victim type to the game manager
