@@ -1,7 +1,7 @@
-In this seminar we cover how to download and install the software, and how to generate a first robot controller to navigate around a maze like environment.
+In the June seminar we covered how to download and install the software, and how to generate a first robot controller to navigate around a maze-like environment.
 
 ## Seminar Video
-The seminar video can be found below.  This will be updated with the q&a from Tuesday evening.
+The seminar video can be found below. (N.B.: some of the content and visuals may vary from the latest release. Please refer to the written tutorials below the video for up to date information)
 <p align="center">
 <a href = "https://youtu.be/stighxiYKlo">
 <img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid1.PNG?raw=true" width = 450)>
@@ -13,18 +13,21 @@ The seminar video can be found below.  This will be updated with the q&a from Tu
 <img align = right src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/real_robot.thumbnail.jpg" width =200>
 In this challenge, the robot is fixed and as Epuc (this is actually a real world robot!) Your robot has a number of components:
 
-* **Left and Right wheels.** Can be controlled independently to set the speed
-* **Distance Sensors.** A number of distance sensors around the robot to detect walls/objects
-* **Camera**. An RGB camera on the front of the robot to provide visual information 
+* **Left and Right wheels** Can be controlled independently to set the speed
+* **Distance Sensors** A number of distance sensors around the robot to detect walls/objects
+* **Three Cameras** Three RGB camera on the front of the robot (left, right, centre cameras) to provide visual information
+* **Temperature sensor** To detect the heated victims
+* **Bottom Camera** Two RGB camera on the bottom of the robot to sense the ground colour
+
 
 ## Field
 
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field1.png" width =200>
-The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1_SvSJFczGxnr_OfCWiB8iGYwRkC1bd2f/view?usp=sharing">downloaded here.</a> 
+The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1HvrF1O_p7wpD4SApD3A_gSHMyiOO5bac/preview">downloaded here.</a>  (N.B.: The image does not match the tutorial video, since the tutorial video is from a previous release, but in essence the controls are the same)
 <p>
 <p>
 <p>
-We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
+We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>.
 
 ## Tasks/Activities
 After working on this seminar, work through the following tasks (of increasing difficulty):
@@ -33,10 +36,11 @@ After working on this seminar, work through the following tasks (of increasing d
 * To search quicker, could you vary the speed depending on how close you are to walls/objects?  Look at using the sensor values to calculate the speed of the wheels.  
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.com/invite/6FJxZxk).
-
+<!--- 
 ### Upload your code!
 
 When you have worked through your code, please do upload it [here](https://github.com/jaehughes/RescueMazeExamples)! Add a new folder to the python/c++ examples and add your code.  Add a readme describing what the code does.  We want to use this to create a bank of example code, and will also select a couple of examples from each tutorial and will highlight them in the next seminar.
+--->
 
 ## Exemplar Code
 
@@ -44,7 +48,7 @@ Below we step through the example code developed step by step, explaining what i
 
 
 ***
-If you are new to Python, please don't worry, we will try and explain as we go along.  One thing to watch out for is that the spacing/tabbing really matters, so be careful with that.  This are also many useful Python 'cheat' sheets onlinie such as <a href="https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf"> this one </a> to help you.
+If you are new to Python, please don't worry, we will try and explain as we go along.  One thing to watch out for is that the spacing/tabbing really matters, so be careful with that.  This are also many useful Python 'cheat' sheets online such as <a href="https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf"> this one </a> to help you.
 ***
 ### Step-by-Step Introduction of the Code
 
@@ -68,9 +72,9 @@ frontSensors = []     # Create an empty list to store the front sensor values
 ```
 In the next step in the program, we get the distance sensor readings, stored them in the lists and enable the sensors to  update with ever time step.  
 
-The robot has an number of distance sensors with two front, two left, two right and two backwards (for details about the robot and sensors vist the webots site [here](https://cyberbotics.com/doc/guide/epuck).  The picture here shows the location of these on the robots, and how they are named:
+The robot has a number of distance sensors with two front, two left, two right and two backwards (for details about the robot and sensors visit the Webots site [here](https://cyberbotics.com/doc/guide/epuck).  The picture here shows the location of these on the robots, and how they are named:
 <p align="center">
-<img align = center src="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/sensors_and_leds.png" width = 400>
+<img align = center src="https://drive.google.com/file/d/1zddOYcrO9hPP32xta5EkrG4jXZPY79N3/preview" width = 400>
 </p>
 
 Using these labels (ps0 - ps7) we can append these values to the empty list we created above, and enable them to updated with every timestep in which the simulation updates.  We do this for the two front, left and right sensors.
@@ -92,7 +96,7 @@ leftSensors.append(robot.getDistanceSensor("ps6"))
 leftSensors[1].enable(timeStep)
 ```
 
-Next, we create an array in which we set the speeds - we start by initalizing these to the max speed (which we defined at the beginning).  We also set the 'position', we set this to be infinite, as this allows the wheels to turn infinitely, they are not limited by turning a certain amount.
+Next, we create an array in which we set the speeds - we start by initialising these to the max speed (which we defined at the beginning).  We also set the 'position', we set this to be infinite, as this allows the wheels to turn infinitely, they are not limited by turning a certain amount.
 
 ``` Python
 #        [left wheel speed, right wheel speed]
@@ -102,7 +106,7 @@ wheel_left.setPosition(float("inf"))
 wheel_right.setPosition(float("inf"))
 
 ```
-We setup some functions which we can then call to set the movement of the robot.  In each of these we set the speed of the left and right wheel using the speeds list.
+We set up some functions which we can then call to set the movement of the robot.  In each of these we set the speed of the left and right wheel using the speeds list.
 
 ``` Python
 def turn_right():
