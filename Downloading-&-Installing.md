@@ -24,8 +24,13 @@ There are key components which make up  the simulation system.  These must each 
 * **If your Webots screen comes up blank/black. ** Copy and the download,  unzip to a separate folder before opening the world.  It should then work. 
 * **Can't load a controller. **  This most likely means that Python has not been added to the Path correctly.  To adress this:
 1) Check to see if Python is in your path.  Goto Command Prompt --> type PATH.  Your will get some file lcoations returned. Is Python in this?  If not add it using this method: https://datatofish.com/add-python-to-windows-path/
+(Mac: type `echo $PATH`. To find the full path python3, type `which python3` in the terminal)
+
 2) To check this has worked, open a new command prompt windows and type 'python' - python should now open
-3) Now tell Webots where python is.  Open webots --> tools--> prefereces --> python command.  enter 'python' of the same word used in your path. 
+
+3) Now tell Webots where python is.  Open Webots --> tools--> Preferences --> python command (Mac: Webots --> Preferences).  enter 'python' of the same word used in your path. 
+
+Mac: If python3.7 was previously installed using anaconda, it is likely to cause errors. Install a new version of python3.7 directly from the python website. This should install python in /Library/Frameworks/Python.framework/Versions/3.7/bin. In Webots —> preferences copy the full path to the newly installed python3.7 (ie.: /Library/Frameworks/Python.framework/Versions/3.7/bin/python3)
 
 Paths are messy and frustrating, and it can take a bit of work to iron out all the issues!
 
