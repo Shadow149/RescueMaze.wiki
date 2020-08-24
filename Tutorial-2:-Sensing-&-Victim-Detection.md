@@ -1,10 +1,10 @@
-In this seminar we cover:
+In the June Seminar we have covered: 
 * Using GPS and position sensing
 * Using the camera to detect and identify victims
 * Using the camera to identify swamp and trap areas
 
 ## Seminar Video
-The seminar video can be found below (click on the picture).  This will be updated with the q&a from Wednesday evening.
+The seminar video can be found below (click on the picture). (N.B.: some of the content and visuals may vary from the latest release. Please refer to the written tutorials below the video for up to date information)
 <p align="center">
 <a href = "https://youtu.be/8yeg3zwSqQI">
 <img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid2.PNG?raw=true" width = 450)>
@@ -14,7 +14,7 @@ The seminar video can be found below (click on the picture).  This will be updat
 
 ## Field
 
-<img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/field2.png" width =250>
+<img align = right src="https://drive.google.com/uc?id=11VVWFvt7ZVSvMofYUDhqdLZgr6_uPsyy" width =250>
 The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1W65XPEa7GAFh6r1nARoKkZ4zgnha56gd/view?usp=sharing">downloaded here.</a> 
 This new field now includes victims in addition to having the brown 'swamp' area where speed is reduced, and also having the black 'trap hole' areas.  
 
@@ -30,9 +30,11 @@ After working on this seminar, work through the following tasks (of increasing d
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.com/invite/6FJxZxk).
 
+<!---
 ### Upload your code!
 
 When you have worked through your code, please do upload it here! Add a readme describing what the code does.  We want to use this to create a bank of example code, and will also select a couple of examples from each tutorial and will highlight them in the next seminar.
+--->
 
 ## Exemplar Code
 
@@ -85,15 +87,16 @@ wheel_left = robot.getMotor("left wheel motor")
 wheel_right = robot.getMotor("right wheel motor")
 
 ```
-Now, we can also get more sensors.  First, we start with the camera.  If you remember, the camera is on the front of the robot - the details of the camera (from the webots site) are below:
+Now, we can also get more sensors.  First, we start with the cameras.  If you remember, there are three cameras on the front of the robot - the details of the sensor locations are below:
 
-<img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/camera.PNG?raw=true" width = 400>
+<img src="https://drive.google.com/uc?id=1o9qCxWJXbhmS9oURrqRnyHzBhwGiD_lq" width = 400>
 
-As we did with the wheels, we 'get the camera' object, and enable the camera with `camera.enable(timeStep)` which sets the camera feed to update with ever time step.  We also enable recognition.  
+As we did with the wheels, we 'get the camera' object, and enable the camera with `camera.enable(timeStep)` which sets the camera feed to update with ever time step. We also enable recognition.  
 
 ``` python
 
-camera = robot.getCamera("camera")
+# Get the centre camera
+camera = robot.getCamera("camera_centre")
 camera.enable(timeStep)
 camera.recognitionEnable(timeStep)
 
@@ -141,7 +144,7 @@ wheel_right.setPosition(float("inf"))
 ``` 
 Now we have established sensors.  We start setting up some functions which we will later call.  The first is to send messages between the robot and the controller.  We need this for the robot to score points! the robot must send a message to the controller with the victim type and location to the controller to indicate that a 'victim' has been found.
 
-In this function - we get the position using the gps `gps.getValues()`.  We also ensure messageSent (which we established close to the beginning) is a global variable.  We make sure that messageSent is not true (i.e. not already sending a message), and then we send a message.  Messages must be sent using a certain order: [robot type, position x cm, position z cm, victim type].  We package this in a 'struct'.  Inside this `struct.pack()` we first identify the format of the variables we are sending `'i i i c'`  this corresponds to sending an [integer integer integer character].  This is then followed with the actual values: `0, int(position[0] * 100), int(position[2] * 100), b'H'`.
+In this function - we get the position using the gps `gps.getValues()`.  We also ensure messageSent (which we established close to the beginning) is a global variable.  We make sure that messageSent is not true (i.e. not already sending a message), and then we send a message.  Messages must be sent using a certain order: [position x cm, position z cm, victim type].  We package this in a 'struct'.  Inside this `struct.pack()` we first identify the format of the variables we are sending `'i i c'`  this corresponds to sending an [integer integer character].  This is then followed with the actual values: `int(position[0] * 100), int(position[2] * 100), b'H'`.
  
 
 ``` python
@@ -151,12 +154,12 @@ def sendMessage():
 
     if not messageSent:
         #robot type, position x cm, position z cm, victim type
-        message = struct.pack('i i i c', 0, int(position[0] * 100), int(position[2] * 100), b'H')
+        message = struct.pack('i i c', int(position[0] * 100), int(position[2] * 100), b'H')
         emitter.send(message)
         messageSent = True
 ``` 
-The next function is used to find when the robot is <0.1 m from the vitim.  We do this using Pythagoras theorum to find the distance:
-<img src="https://i0.wp.com/pythagoras.nu/wp-content/uploads/2019/03/pythagoras-theorem.png?fit=480%2C352&ssl=1" width = 250>
+The next function is used to find when the robot is <0.1 m from the victim.  We do this using Pythagoras theorem to find the distance:
+<img src="https://i0.wp.com/pythagoras.nu/wp-content/uploads/2019/03/pythagoras-theorem.png?fit=480%2C352&ssl=1" width = 200>
 
 The function then returns true if it is within 0.1m.
 
@@ -165,7 +168,9 @@ def nearObject(position):
     return math.sqrt((position[0] ** 2) + (position[2] ** 2)) < 0.10
 
 ``` 
-The next function finds all the victims that the camera can see, we do this using the camera.  We look for items which are white, color `[1,1,1]`.  We then append these to a list of victim positions.  We can then use these positions to move to within 0.1m from the victims.
+
+<!--- NOT EDITED BELOW --->
+The next function finds all the victims that the camera can see, we do this using the camera.  We look for items which are white, colour `[1,1,1]`.  We then append these to a list of victim positions.  We can then use these positions to move to within 0.1m from the victims.
 
 ``` python
 def getVisibleVictims():
