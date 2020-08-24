@@ -42,7 +42,7 @@ Paths are messy and frustrating, and it can take a bit of work to iron out all t
 
 
 ## Word of warning:
-If you delete any entities/elements within Webots or run any of the new worlds in Webots 2019b, Webots is known to either crash or not run the simulation. Please either download Erebus if you have deleted anything by accident or reopen the world without saving changes and make sure you're running Webots 2020a.
+If you delete any entities/elements within Webots or run any of the new worlds in Webots 2019b, Webots is known to either crash or not run the simulation. The same applies for Webots 2020b. Please either download Erebus if you have deleted anything by accident or reopen the world without saving changes and make sure you're running _**Webots 2020a**_.
 
 ## System Requirements
  * OS-Linux: LTS version 18.04, Linux 64 (x86-64)
