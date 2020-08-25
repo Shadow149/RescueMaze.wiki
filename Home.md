@@ -7,7 +7,7 @@ Erebus is a robot rescue simulation competition environment in which you must de
 It is built on the [Webots](https://cyberbotics.com/), a robotic simulation platform designed for a professional use and has been widely used in industry, education and research. Cyberbotics maintains Webots as its main product continuously since 1998. Here is a link to [Webots official User Guide.](https://cyberbotics.com/doc/guide/index)
 On this site we present documentation as well as tutorials and guides for using the Erebus simulator. 
 
-**The latest release can be found [here](https://github.com/Shadow149/RescueMaze/releases).  This was updated on 13th August 2020 and superseeds any previous version.  This can be downloaded and installed on top of previous versions.**
+**The latest release can be found [here](https://github.com/Shadow149/RescueMaze/releases).  This was updated on 18th August 2020 and superseeds any previous version.  This can be downloaded and installed on top of previous versions.**
 
 ## September 2020 International Online Competition 
 
@@ -23,17 +23,17 @@ Completion of registration of interest [here](https://docs.google.com/forms/d/e/
 
 ## Tutorials and Getting Started 
 
-We have a number of tutorials which aim to allow you to develop a basic program and assume no prior knowledge.  These include both video tutorials and text based tutorials with example code. 
+We have a number of tutorials which aim to allow you to develop a basic program and assume no prior knowledge.  These include both video tutorials and text based tutorials with example code. However, the tutorials are based on [Release 3](https://github.com/Shadow149/RescueMaze/releases/tag/v1.1.1) which is slightly different to the most recent release. If there are any queries do not hesitate to ask us through discord (link at the bottom of this page). 
 
 * [Tutorial 1:](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Downloading-and-moving) Introduction, installation and getting started with basic movement
 * [Tutorial 2:](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-2:-Sensing-&-Victim-Detection) Sensing, and victim detection
 * [Tutorial 3: ](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-3:-Getting-Competition-Ready) More advanced navigation & sensing.  
 
-
+<!---
 ## Mailing List
 
-To keep upto date with updates and competitions joins the mailing list here!
-
+To keep up to date with updates and competitions joins the mailing list here!
+--->
 
 ## Support & Assistance
 
@@ -45,3 +45,5 @@ Join: https://discord.com/invite/6FJxZxk
 https://junior.forum.robocup.org/
 
 * Contact us directly at: erebusrescuemaze@gmail.com 
+
+* You can join the RoboCupJunior [mailing list](http://eepurl.com/g-II71) to receive notifications and up to date information not only about this competition but about the league. 
