@@ -1,21 +1,29 @@
-In the June Seminar we have covered: 
+In this June Seminar Tutorial we are covering: 
 * Using GPS and position sensing
-* Using the camera to detect and identify victims
-* Using the camera to identify swamp and trap areas
+* Using the camera to detect visual victims
+* Using the colour camera to identify swamp and trap areas
 
 ## Seminar Video
-The seminar video can be found below (click on the picture). (N.B.: some of the content and visuals may vary from the latest release. Please refer to the written tutorials below the video for up to date information)
+The seminar video can be found below (click on the picture). 
 <p align="center">
 <a href = "https://youtu.be/8yeg3zwSqQI">
 <img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid2.PNG?raw=true" width = 450)>
 </a>
 </p>
+### Changes from the seminar video
+
+Some of the content and visuals may vary from the latest release, since the June seminars were based on [Release 3](https://github.com/Shadow149/RescueMaze/releases/tag/v1.1.1). 
+
+Some of the major changes you may encounter are as such: 
+* Different robot size
+* Different method of detecting visual victims
+* Change in method of sending data to the game controller
 
 
 ## Field
 
 <img align = right src="https://drive.google.com/uc?id=11VVWFvt7ZVSvMofYUDhqdLZgr6_uPsyy" width =250>
-The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1W65XPEa7GAFh6r1nARoKkZ4zgnha56gd/view?usp=sharing">downloaded here.</a> 
+The field/environment which accompanies this tutorial can be  <a id="raw-url" href="https://drive.google.com/file/d/1W65XPEa7GAFh6r1nARoKkZ4zgnha56gd/view?usp=sharing">downloaded here.</a> 
 This new field now includes victims in addition to having the brown 'swamp' area where speed is reduced, and also having the black 'trap hole' areas.  
 
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
@@ -23,18 +31,13 @@ We also have a short video showing how to change fields <a href="https://youtu.b
 
 ## Tasks/Activities
 After working on this seminar, work through the following tasks (of increasing difficulty):
-* Ensure you can detect all victims of different types
+* Can you detect all of the the visual victims
 * 'Map' the field as you go, generate a 2D array and as you move around, store in this what is at that particular location -  e.g. swamp/trap, so you can then avoid in the future
 * Monitoring the timer, to ensure that you can exit before the end of the 8 minutes
 * Add on detection for the different victim types using vision
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.com/invite/6FJxZxk).
 
-<!---
-### Upload your code!
-
-When you have worked through your code, please do upload it here! Add a readme describing what the code does.  We want to use this to create a bank of example code, and will also select a couple of examples from each tutorial and will highlight them in the next seminar.
---->
 
 ## Exemplar Code
 
