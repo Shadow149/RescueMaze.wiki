@@ -1,4 +1,12 @@
-In the June seminar we covered how to download and install the software, and how to generate a first robot controller to navigate around a maze-like environment.
+## Content Summary
+
+In this June Seminar Tutorial we are covering: 
+* Introduction to the simulation software and the field/robot
+* Generate a first robot controller to navigate around a maze-like environment
+
+## Download and installation
+
+Please refer to [this page](https://github.com/Shadow149/RescueMaze/wiki/Downloading-&-Installing). 
 
 ## Seminar Video
 The seminar video can be found below. (N.B.: some of the content and visuals may vary from the latest release. Please refer to the written tutorials below the video for up to date information)
@@ -24,7 +32,7 @@ In this challenge, the robot is fixed and as Epuc (this is actually a real world
 
 ![image](https://drive.google.com/uc?id=1HvrF1O_p7wpD4SApD3A_gSHMyiOO5bac)
 
-The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1_SvSJFczGxnr_OfCWiB8iGYwRkC1bd2f/view?usp=sharing">downloaded here.</a> 
+The field/environment which accompanies this tutorial can be  <a id="raw-url" href="https://drive.google.com/file/d/1_SvSJFczGxnr_OfCWiB8iGYwRkC1bd2f/view?usp=sharing">downloaded here</a> (N.B.: The image does not match the tutorial since the tutorial is based on release 3 rather than the most recent release).
 <p>
 <p>
 <p>
@@ -132,9 +140,7 @@ Here we have the main body of the program.  First we setup a while loop that run
 We then have a number of if statements, that check the different sensors to detect walls or obstacles.  First, we consider the left and right sensors.  There are two of each of the sensors so we loop through these using a for loop with a range of 2 ` for i in range(2):`.  Inside this, we then check to see if the sensors are below 80, and is we then turn the correct way to avoid the wall.  Now, how do we decide what sensor value to use?  The figure below shows the values that you return from the distance sensors - Y-axis is the sensor value (units), X-axis is the distance from the sensor in meters. 
 <p align="center">
 <img align = "center" src ="https://raw.githubusercontent.com/cyberbotics/webots/master/docs/guide/images/robots/epuck/distance_sensor_lookup_table.png" width = 400>
-<zp
 
-<\p>
 
 As you can see 80 corresponds to around xxx, which is a reasonable choice give the size of the worlds we are considering.
 
