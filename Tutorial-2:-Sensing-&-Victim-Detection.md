@@ -1,3 +1,5 @@
+## Content Summary
+
 In this June Seminar Tutorial we are covering: 
 * Using GPS and position sensing
 * Using the camera to detect visual victims
@@ -10,6 +12,7 @@ The seminar video can be found below (click on the picture).
 <img src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/vid2.PNG?raw=true" width = 450)>
 </a>
 </p>
+
 ### Changes from the seminar video
 
 Some of the content and visuals may vary from the latest release, since the June seminars were based on [Release 3](https://github.com/Shadow149/RescueMaze/releases/tag/v1.1.1). 
