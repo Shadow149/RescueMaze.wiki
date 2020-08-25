@@ -16,15 +16,15 @@ In this challenge, the robot is fixed and as Epuc (this is actually a real world
 * **Left and Right wheels** Can be controlled independently to set the speed
 * **Distance Sensors** A number of distance sensors around the robot to detect walls/objects
 * **Three Cameras** Three RGB camera on the front of the robot (left, right, centre cameras) to provide visual information
-* **Temperature sensor** To detect the heated victims
-* **Bottom Camera** Two RGB camera on the bottom of the robot to sense the ground colour
+* **Temperature sensors** To detect the heated victims on the left and right
+* **Bottom Camera** An RGB camera on the bottom of the robot to sense the ground colour
 
 
 ## Field
 
 ![image](https://drive.google.com/uc?id=1HvrF1O_p7wpD4SApD3A_gSHMyiOO5bac)
 
-The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1_SvSJFczGxnr_OfCWiB8iGYwRkC1bd2f/view?usp=sharing">downloaded here.</a>  (N.B.: The image does not match the tutorial video, since the tutorial video is from a previous release, but in essence the controls are the same)
+The field/environment which accompanies this tutorial (and is shown to the right) can be  <a id="raw-url" href="https://drive.google.com/file/d/1_SvSJFczGxnr_OfCWiB8iGYwRkC1bd2f/view?usp=sharing">downloaded here.</a> 
 <p>
 <p>
 <p>
@@ -73,7 +73,7 @@ frontSensors = []     # Create an empty list to store the front sensor values
 ```
 In the next step in the program, we get the distance sensor readings, stored them in the lists and enable the sensors to  update with ever time step.  
 
-The robot has a number of distance sensors with two front, two left, two right and two backwards (for details about the robot and sensors visit the Webots site [here](https://cyberbotics.com/doc/guide/epuck).  The picture here shows the location of these on the robots, and how they are named:
+The robot has a number of distance sensors with two front, two left, two right and two backwards (for details about the robot and sensors visit the Webots site [here](https://cyberbotics.com/doc/guide/epuck) ).  The picture here shows the location of these on the robots, and how they are named (there are some additions from the original epuck robot native to the Webots environment). 
 ![image](https://drive.google.com/uc?id=1o9qCxWJXbhmS9oURrqRnyHzBhwGiD_lq)
 
 Using these labels (ps0 - ps7) we can append these values to the empty list we created above, and enable them to updated with every timestep in which the simulation updates.  We do this for the two front, left and right sensors.
@@ -160,8 +160,18 @@ while robot.step(timeStep) != -1:
     if frontSensors[0].getValue() > 80 and frontSensors[1].getValue() > 80:
         spin()
 
-    wheel_left.setVelocity(speeds[0])              # Send the speed values we have choosen to the robot
+    wheel_left.setVelocity(speeds[0])              # Send the speed values we have chosen to the robot
     wheel_right.setVelocity(speeds[1])
     
 
 ```
+
+
+<!--- 
+Comments: 
+
+Last edited by Kai Junge, 25/8/2020
+
+I think the information here corresponds with the latest release (6).
+
+---> 
