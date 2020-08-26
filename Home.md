@@ -30,6 +30,7 @@ We have a number of tutorials which aim to allow you to develop a basic program 
 * [Tutorial 1:](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Introduction-to-the-platform-and-first-steps) Introduction, installation and getting started with basic movement
 * [Tutorial 2:](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-2:-Sensing-&-Victim-Detection) Sensing, and victim detection
 * [Tutorial 3: ](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-3:-Getting-Competition-Ready) More advanced navigation & sensing.  
+* [C/C++ Tutorial](https://docs.google.com/document/d/1LeHxmES7ziVNa0tyb_5W5IZqV-OQQVs5LYD7Hwr-itU/edit)
 
 <!---
 ## Mailing List
@@ -49,3 +50,5 @@ https://junior.forum.robocup.org/
 * Contact us directly at: erebusrescuemaze@gmail.com 
 
 * You can join the RoboCupJunior [mailing list](http://eepurl.com/g-II71) to receive notifications and up to date information not only about this competition but about the league. 
+
+* The RoboCupJunior Rescue League competition [website](https://rescue.rcj.cloud/events/2020/simulation/index.html)
