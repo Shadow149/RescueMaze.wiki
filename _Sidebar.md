@@ -15,10 +15,9 @@
 
 ## Platform Details
 * [The Robot][rob]
-* [Abstraction Layer][abs]
 * [Competition Controller][co]
 * [Generating New Worlds][gen]
-
+<!--- * [Abstraction Layer][abs] ---> 
 
 
 [home]: https://github.com/Shadow149/RescueMaze/wiki
