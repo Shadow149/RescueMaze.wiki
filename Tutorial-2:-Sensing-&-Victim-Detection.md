@@ -371,56 +371,54 @@ if (robot.getTime() - startTime) < duration:
 Below this, we have an else-if statement. This section effectively acts like a second timer for victim detection. Once a victim is detected, the variable `victimDetectedGlobal` is set to true, and the timer `victimTimer` is reset. If these two conditions are met, the main loop will be inside this else-if statement, until 3 seconds has passed which is the amount of time the robot needs to stop by a victim to gain points. Once the 3 seconds are over, the robot spins for 0.5 seconds to move away from the victim. This is a way for the robot to not detect the same victim twice in a row, but it is advised for better ways to be explored. 
 
 ``` python
-    elif victimDetectedGlobal:
+elif victimDetectedGlobal:
 
-        if (robot.getTime() - victimTimer) > 3: 
-            print("Move away from victim")
-            spin()
-            wheel_left.setVelocity(speeds[0])
-            wheel_right.setVelocity(speeds[1])
+    if (robot.getTime() - victimTimer) > 3: 
+        print("Move away from victim")
+        spin()
+        wheel_left.setVelocity(speeds[0])
+        wheel_right.setVelocity(speeds[1])
 
-            startTime = robot.getTime()
-            duration = 0.5
-            victimDetectedGlobal = False
+        startTime = robot.getTime()
+        duration = 0.5
+        victimDetectedGlobal = False
 ``` 
 
 Finally we return to the most state the robot is in most of the time, used to explore and move around in the field. While most sections are similar, there are some additions from tutorial 1. These are the functions called to detect victims and the hole/swamps. 
 
 ``` python
+else:
+    startTime = 0
+    duration = 0
 
-    else:
-        startTime = 0
-        duration = 0
+    speeds[0] = max_velocity
+    speeds[1] = max_velocity
 
-        speeds[0] = max_velocity
-        speeds[1] = max_velocity
+    for i in range(2):
+        #for sensors on the left, either
+        if leftSensors[i].getValue() < sensor_value:
+            turn_right()
+        #for sensors on the right, either
+        elif rightSensors[i].getValue() < sensor_value:
+            turn_left()
+    
+    # See if the front distance sensors are seeing anything ahead of itself
+    if frontSensors[0].getValue() < sensor_value and frontSensors[1].getValue() < sensor_value:
+        spin()
 
-        for i in range(2):
-            #for sensors on the left, either
-            if leftSensors[i].getValue() < sensor_value:
-                turn_right()
-            #for sensors on the right, either
-            elif rightSensors[i].getValue() < sensor_value:
-                turn_left()
-        
-        # See if the front distance sensors are seeing anything ahead of itself
-        if frontSensors[0].getValue() < sensor_value and frontSensors[1].getValue() < sensor_value:
-            spin()
+    # Detect victims
+    if usecamera:
+        stopAtVisualVictim() 
 
-        # Detect victims
-        if usecamera:
-            stopAtVisualVictim() 
-
-        if victimDetectedGlobal:
-            stop()
-            victimTimer = robot.getTime()
+    if victimDetectedGlobal:
+        stop()
+        victimTimer = robot.getTime()
 
 
-        # Avoid if any tiles are detected
-        avoidTiles()
+    # Avoid if any tiles are detected
+    avoidTiles()
 
-        # Set the velocities of the wheels
-        wheel_left.setVelocity(speeds[0])
-        wheel_right.setVelocity(speeds[1])
-
+    # Set the velocities of the wheels
+    wheel_left.setVelocity(speeds[0])
+    wheel_right.setVelocity(speeds[1])
 ``` 
