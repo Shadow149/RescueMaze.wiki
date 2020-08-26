@@ -87,13 +87,14 @@ In this tutorial, the changes from the code in tutorial 2 will be run down and e
 
 The first change is the addition of two heat/temperature sensors on either side of the robot. This is done in the same way as other sensors. 
 
-`# Declare heat/temperature sensor
+``` python
+# Declare heat/temperature sensor
 left_heat_sensor = robot.getLightSensor("left_heat_sensor")
 right_heat_sensor = robot.getLightSensor("right_heat_sensor")
 
 left_heat_sensor.enable(timeStep)
 right_heat_sensor.enable(timeStep)
-`
+```
 
 Similar to the function `stopAtVisualVictim`, a new function `stopAtHeatedVictim` is introduced. This function is quite straightforward, with an if statement to see if the two temperature sensors are reading more than a particular threshold of 37. Note the attenuation is quite high, so you must be quite near the victim to detect this temperature increase.
 ``` python
