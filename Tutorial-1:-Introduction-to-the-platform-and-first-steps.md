@@ -21,23 +21,51 @@ Throughout the tutorials we will be going through from the very basics to writin
 
 1. Run the world.wbt file from /game/worlds/newworld.wbt, opening it in Webots.
 2. Press the LOAD CONTROLLER button in the Competition Controller displayed on the left side of the screen, and select the sample code you just downloaded.
+
 <p align="center">
-<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/panel.jpg" style="width:100%;")>
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/panel.jpg" style="width:100%;")><\p>
 
 When the program is loaded, the colour of the LOAD CONTROLLER button changes to orange.
 
 <p align="center">
-<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/loaded.jpg" style="width:100%;")>
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/loaded.jpg" style="width:100%;")> <\p>
 
 3. When you press the start button, the robot appears in the world and starts moving.
 
 <p align="center">
-<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/loaded.jpg" style="width:100%;")>
-4. To stop the robot temporarily, press the pause button
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/play.jpg" style="width:100%;")> <\p>
+
+4. To stop the robot temporarily, press the pause button.
+
+<p align="center">
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/pause.jpg" style="width:100%;")> <\p>
 
 5. If the robot is stuck, pressing the RELOCATE button will relocate the robot to the last reached checkpoint.
 
+<p align="center">
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/relocate.jpg" style="width:100%;")> <\p>
+
 6. Press the reset button to reset the loaded program and the game in progress.
+
+<p align="center">
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/reset.jpg" style="width:100%;")> <\p>
+
+### Manually move the robot where you want it to go
+
+When you click on a robot in the simulation window, red, blue, and green arrows will appear. You can move the robot to any position by grabbing this arrow with the mouse. You can also hold shift and move the robot around freely. Note that the robot will not be displayed until the program is started. 
+
+<p align="center">
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/manual.jpg" style="width:100%;")> <\p>
+
+### Common problems & Fixes
+
+* Competition Controller does not appear
+> 1. If the Scene Tree is not displayed, go to Tools –> Scene Tree in the top menu to display it.
+> 2. Find “DEF MAINSUPERVISOR Robot” in the Scene Tree and right-click it. Click on “Show Robot Window”.
+
+<p align="center">
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/showrobot.png" width = 300)> <\p>
+
 
 ## Seminar Video
 The seminar video can be found below. (N.B.: some of the content and visuals may vary from the latest release. Please refer to the written tutorials below the video for up to date information)
@@ -198,13 +226,3 @@ while robot.step(timeStep) != -1:
     
 
 ```
-
-
-<!--- 
-Comments: 
-
-Last edited by Kai Junge, 25/8/2020
-
-I think the information here corresponds with the latest release (6).
-
----> 
