@@ -13,7 +13,7 @@ The seminar video can be found below (click on the picture).
 </a>
 </p>
 
-### Changes from the seminar video
+### Changes from the seminar video for this tutorial
 
 Some of the content and visuals may vary from the latest release, since the June seminars were based on [Release 3](https://github.com/Shadow149/RescueMaze/releases/tag/v1.1.1). 
 
