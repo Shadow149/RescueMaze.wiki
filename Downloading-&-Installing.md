@@ -19,6 +19,13 @@ There are key components which make up  the simulation system.  These must each 
 
 
 ***
+
+## Installing external libraries
+Throughout the tutorial you will encounter the use of external libraries such as `numpy` and `opencv`. These can be installed into your python environment using a package installer tool called pip. Installation guide to get pip working on your environment can be found [here](https://pip.pypa.io/en/stable/installing/). 
+
+Once pip is installed, external libraries can be installed easily. For example to install numpy (a numerical analysis tool) you would type `pip install numpy` in your terminal/command line. 
+
+***
 ## Common problems & Fixes
 
 * **If your Webots screen comes up blank/black. ** Copy and the download,  unzip to a separate folder before opening the world.  It should then work. 
@@ -34,6 +41,8 @@ Mac: If python3.7 was previously installed using anaconda, it is likely to cause
 
 Paths are messy and frustrating, and it can take a bit of work to iron out all the issues!
 
+
+* Installing packages using pip. If external libraries do not register despite having run `pip install "package name"`, see if it has indeed been installed by typing `pip list`. If not, try running `pip3 install "package name"`, and check using `pip3 list`.
 
 
 ***
