@@ -8,6 +8,37 @@ In this tutorial we are covering:
 
 Please refer to [this page](https://github.com/Shadow149/RescueMaze/wiki/Downloading-&-Installing). 
 
+## Example code demo
+
+Before diving into the details of the platform, let's run the example code and have a quick play around with the interface to see how it all looks like when the robot is moving and performing tasks!
+
+The complete sample code can be found either [here](https://github.com/Shadow149/RescueMaze/blob/master/player_controllers/ExamplePlayerController_updated.py) 
+<!--- or in the `/player_controllers` file from the latest release.  --->
+
+Throughout the tutorials we will be going through from the very basics to writing up this example code so you can try to write your own code to improve it. But let's first test it to see what it can do. 
+
+### Running the sample code
+
+1. Run the world.wbt file from /game/worlds/newworld.wbt, opening it in Webots.
+2. Press the LOAD CONTROLLER button in the Competition Controller displayed on the left side of the screen, and select the sample code you just downloaded.
+<p align="center">
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/panel.jpg" style="width:100%;")>
+
+When the program is loaded, the colour of the LOAD CONTROLLER button changes to orange.
+
+<p align="center">
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/loaded.jpg" style="width:100%;")>
+
+3. When you press the start button, the robot appears in the world and starts moving.
+
+<p align="center">
+<img src="https://gitlab.com/rcj-rescue-tc/erebus-document/-/raw/master/content/en/docs/Tutorials/1%20Run%20Sample/loaded.jpg" style="width:100%;")>
+4. To stop the robot temporarily, press the pause button
+
+5. If the robot is stuck, pressing the RELOCATE button will relocate the robot to the last reached checkpoint.
+
+6. Press the reset button to reset the loaded program and the game in progress.
+
 ## Seminar Video
 The seminar video can be found below. (N.B.: some of the content and visuals may vary from the latest release. Please refer to the written tutorials below the video for up to date information)
 <p align="center">
