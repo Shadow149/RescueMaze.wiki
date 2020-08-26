@@ -25,7 +25,7 @@
 [sem]: https://github.com/Shadow149/RescueMaze/wiki#robocupjunior-2020-online-seminars-23rd-27th-june
 [sup]: https://github.com/Shadow149/RescueMaze/wiki#support--assistance
 [dow]:https://github.com/Shadow149/RescueMaze/wiki/Downloading-&-Installing
-[t1]: https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Downloading-and-moving
+[t1]: https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Introduction-to-the-platform-and-first-steps
 [t2]: https://github.com/Shadow149/RescueMaze/wiki/Tutorial-2:-Sensing-&-Victim-Detection
 [t3]: https://github.com/Shadow149/RescueMaze/wiki/Tutorial-3:-Getting-Competition-Ready
 [cpp]: https://docs.google.com/document/d/1LeHxmES7ziVNa0tyb_5W5IZqV-OQQVs5LYD7Hwr-itU/edit 
