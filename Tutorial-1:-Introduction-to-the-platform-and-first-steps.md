@@ -1,6 +1,6 @@
 ## Content Summary
 
-In this June Seminar Tutorial we are covering: 
+In this tutorial we are covering: 
 * Introduction to the simulation software and the field/robot
 * Generate a first robot controller to navigate around a maze-like environment
 
@@ -45,15 +45,11 @@ After working on this seminar, work through the following tasks (of increasing d
 * To search quicker, could you vary the speed depending on how close you are to walls/objects?  Look at using the sensor values to calculate the speed of the wheels.  
 
 Remember, for help/advice, or if you want to share ideas, head to [discord](https://discord.com/invite/6FJxZxk).
-<!--- 
-### Upload your code!
 
-When you have worked through your code, please do upload it [here](https://github.com/jaehughes/RescueMazeExamples)! Add a new folder to the python/c++ examples and add your code.  Add a readme describing what the code does.  We want to use this to create a bank of example code, and will also select a couple of examples from each tutorial and will highlight them in the next seminar.
---->
 
 ## Exemplar Code
 
-Below we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code1.py).
+Below we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code1.py). This code was used for the seminar video, and also runs on the latest release. 
 
 
 ***
