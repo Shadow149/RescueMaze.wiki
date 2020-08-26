@@ -1,6 +1,6 @@
 ## Content Summary
 
-In this June Seminar Tutorial we are covering: 
+In this Tutorial we are covering: 
 * Using GPS and position sensing
 * Using the camera to detect visual victims
 * Using the colour camera to identify swamp and trap areas
@@ -26,8 +26,8 @@ Some of the major changes you may encounter are as such:
 ## Field
 
 <img align = right src="https://drive.google.com/uc?id=11VVWFvt7ZVSvMofYUDhqdLZgr6_uPsyy" width =250>
-The field/environment which accompanies this tutorial can be  <a id="raw-url" href="https://drive.google.com/file/d/1W65XPEa7GAFh6r1nARoKkZ4zgnha56gd/view?usp=sharing">downloaded here.</a> 
-This new field now includes victims in addition to having the brown 'swamp' area where speed is reduced, and also having the black 'trap hole' areas.  
+The field/environment which accompanies the seminar video can be  <a id="raw-url" href="https://drive.google.com/file/d/1W65XPEa7GAFh6r1nARoKkZ4zgnha56gd/view?usp=sharing">downloaded here.</a> 
+This field now includes victims in addition to having the brown 'swamp' area where speed is reduced, and also having the black 'trap hole' areas - compared to the first seminar video found in [tutorial 1](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Introduction-to-the-platform-and-first-steps).   
 
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
@@ -44,7 +44,11 @@ Remember, for help/advice, or if you want to share ideas, head to [discord](http
 
 ## Exemplar Code
 
-Below we step through the example code developed step by step, explaining what is going on. Try and build this up by yourself first, referring back to this if you need.  The full uninterrupted program can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2.py).
+The full uninterrupted program used in the seminar can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2.py).
+
+Below we dive into the [example code](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2_webinar_updated.py) developed step by step, explaining what is going on. This is an up to date version of code discussed in the seminar video.
+
+Try and build this up by yourself first, referring back to this if you need.  
 
 ***
 
@@ -59,12 +63,34 @@ import math
 import struct
 
 ```
-In this world we are now dealing with black traps and brown swamps.  To aid detection later we are going to define the color of these.  We do this by converting the color in the binary value, using the  `b'color'` format.
+This seems like a lot but it is not much. Here we try to import opencv (cv2) and numpy using the `try`/`except` commands. These are external packages which needs to be installed into your python environment. The code will still work without these installed, but it won't do visual victim detection. 
+
+For opencv type refer to [here](https://pypi.org/project/opencv-python/), and for numpy refer to [here](https://pypi.org/project/numpy/).
+
+Please refer to the [download and installation guide](https://github.com/Shadow149/RescueMaze/wiki/Downloading-&-Installing) for the procedure. 
+
+``` python
+usecamera = False
+try:
+    import cv2
+    import numpy as np
+    usecamera = True
+    print("Camera-based visual victim detection is enabled.")
+except:
+    print("[WARNING] Since OpenCV and numpy is not installed, the visual victim detection is turned off. \
+        Run 'pip install opencv-python' to install OpenCV and 'pip install numpy' on your terminal/command line.\
+        If you have python2, try 'pip3 install' rather than 'pip install'. ")
+```
+
+
+In this world we are now dealing with black trap holes and brown swamps.  To aid detection later we are going to define the colour of these.  We do this by converting the color in the binary value, using the  `b'color'` format. Here we are assuming that the hole and swamp colour is a particular RGB value. You may want to make sure that this is the case so the robot does in fact detect them. To do so, run the [calibration code](https://github.com/Shadow149/RescueMaze/blob/master/player_controllers/calibrateColourSensor.py) in order to print out on the console what values the colour camera is sensing once the robot is above these tiles. 
+
+
 
 ``` python
 
-trap_colour = b'\n\n\n\xff'
-swamp_colour = b'\x12\x1b \xff'
+hole_colour = b'\x1e\x1e\x1e\xff'
+swamp_colour = b'R\x89\xa7\xff'
 
 ```
 As previously we need to set the timeStep (must be a multiple of 16), and also the upper bound on velocity.
@@ -74,7 +100,15 @@ timeStep = 32
 max_velocity = 6.28
 
 ```
+``` python
+# Threshold for detecting the wall 
+sensor_value = 0.05
+
+# Threshold for the victim being close to the wall
+victimProximity = 0.03
+```
 We also now setup some variables which are going to help us monitor how long we have running, and also to help send a message to the controller, we will come back to these later.
+
 
 ``` python
 messageSent = False
