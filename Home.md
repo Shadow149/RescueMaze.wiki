@@ -25,7 +25,7 @@ Completion of registration of interest [here](https://docs.google.com/forms/d/e/
 
 We have a number of tutorials which aim to allow you to develop a basic program and assume no prior knowledge.  These include both video tutorials and text based tutorials with example code. However, the tutorials are based on [Release 3](https://github.com/Shadow149/RescueMaze/releases/tag/v1.1.1) which is slightly different to the most recent release. If there are any queries do not hesitate to ask us through discord (link at the bottom of this page). 
 
-* [Tutorial 1:](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Downloading-and-moving) Introduction, installation and getting started with basic movement
+* [Tutorial 1:](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Introduction-to-the-platform-and-first-steps) Introduction, installation and getting started with basic movement
 * [Tutorial 2:](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-2:-Sensing-&-Victim-Detection) Sensing, and victim detection
 * [Tutorial 3: ](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-3:-Getting-Competition-Ready) More advanced navigation & sensing.  
 
