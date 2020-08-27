@@ -229,18 +229,7 @@ if usecamera:
 stopAtHeatedVictim() 
 ```
 
-<!---
+
 ### Exiting the maze
 
-Although this was not included in the sample code, you can gain an exit bonus if you "exit" the maze by stopping 
-This if loop is used to exit the maze.  First, we find out how long the controller has been running using `robot.getTime() - program_start` if this is greater than 6 minutes `6*60` we then start looking for the exit color. If the camera sees this color, we are then on the exit tile, so we can send the message to the controller using ` sendMessage(0,0,0,b'E')` where we set the last caracter of the message of `E`. 
-``` python
-
-        if (robot.getTime() - program_start) > (6*60):
-            if colour_camera.getImage() == exit_colour:
-                sendMessage(0,0,0,b'E')
-
-        wheel_left.setVelocity(speeds[0])
-        wheel_right.setVelocity(speeds[1])
-```
---->
+Although this was not included in the sample code, you can gain an exit bonus if you "exit" the maze by stopping and sending a message to the game controller: `sendMessage(0,0,'E')`. The method of finding the start tile must be developed by each team. 
