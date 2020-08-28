@@ -27,7 +27,7 @@ Some of the major changes you may encounter are as such:
 
 <img align = right src="https://drive.google.com/uc?id=11VVWFvt7ZVSvMofYUDhqdLZgr6_uPsyy" width =250>
 The field/environment which accompanies the seminar video can be  <a id="raw-url" href="https://drive.google.com/file/d/1W65XPEa7GAFh6r1nARoKkZ4zgnha56gd/view?usp=sharing">downloaded here.</a> 
-This field now includes victims in addition to having the brown 'swamp' area where speed is reduced, and also having the black 'trap hole' areas - compared to the first seminar video found in [tutorial 1](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Introduction-to-the-platform-and-first-steps).   
+This field now includes victims in addition to having the brown 'swamp' area where speed is reduced, and also having the black 'trap hole' areas - compared to the first seminar video found in [tutorial 1](https://github.com/Shadow149/RescueMaze/wiki/Tutorial-1:-Introduction-to-the-platform-and-first-steps). This world will NOT work with the latest release (only with release 3), but it is here for reference if anyone would like to have a go at it.
 
 We also have a short video showing how to change fields <a href="https://youtu.be/VjHYlgjHD74">here</a>. 
 
