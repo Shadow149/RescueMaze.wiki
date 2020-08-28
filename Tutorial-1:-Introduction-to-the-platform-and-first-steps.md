@@ -91,7 +91,7 @@ In this challenge, the robot is fixed and as Epuc (this is actually a real world
 
 ![image](https://drive.google.com/uc?id=1HvrF1O_p7wpD4SApD3A_gSHMyiOO5bac)
 
-The field/environment which accompanies this tutorial can be  <a id="raw-url" href="https://drive.google.com/file/d/1_SvSJFczGxnr_OfCWiB8iGYwRkC1bd2f/view?usp=sharing">downloaded here</a> (N.B.: The image does not match the tutorial since the tutorial is based on release 3 rather than the most recent release).
+The field/environment which accompanies this tutorial can be  <a id="raw-url" href="https://drive.google.com/file/d/1_SvSJFczGxnr_OfCWiB8iGYwRkC1bd2f/view?usp=sharing">downloaded here</a>. The image does not match the tutorial since the tutorial is based on release 3 rather than the most recent release. This will NOT work with the latest release. 
 <p>
 <p>
 <p>
