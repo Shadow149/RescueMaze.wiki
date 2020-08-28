@@ -13,7 +13,7 @@ There are key components which make up  the simulation system.  These must each 
 <img align="center" width="300" src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/py.PNG?raw=true">
 
 
-2. Install the latest Webots version (2020a) from their official [website](https://cyberbotics.com/#download). [Official Webots Installation guide](https://cyberbotics.com/doc/guide/installation-procedure)
+2. Install the Webots version (r2020a rev1) from their official [website](https://github.com/cyberbotics/webots/releases/tag/R2020a-rev1). Currently r2020a rev1 is stable with our releases. Once we have tested our platform on newer versions on Webots, this page will be updated. More information on the official Webots [Installation guide](https://cyberbotics.com/doc/guide/installation-procedure).
 3. Download and extract the latest Erebus [Release Build](https://github.com/Shadow149/RescueMaze/releases). 
 4. Run the world.wbt file from `\game\worlds\world.wbt`, opening it in Webots.
 
