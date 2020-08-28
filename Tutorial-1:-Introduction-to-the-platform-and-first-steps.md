@@ -19,7 +19,7 @@ Throughout the tutorials we will be going through from the very basics to writin
 
 ### Running the sample code
 
-1. Run the world.wbt file from /game/worlds/newworld.wbt, opening it in Webots.
+1. Run the world.wbt file from /game/worlds/sampleworld.wbt, opening it in Webots.
 2. Press the LOAD CONTROLLER button in the Competition Controller displayed on the left side of the screen, and select the sample code you just downloaded.
 
 <p align="center">
