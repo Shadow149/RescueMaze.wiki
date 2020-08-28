@@ -28,7 +28,7 @@ Some of the major changes you may encounter are as such:
 
 
 <img align = right src="https://github.com/Shadow149/RescueMaze/blob/master/docs/images/comp2.png" width =250>
-The field/environment which accompanies the seminar video (and is shown to the right) can be found <a href="https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing"> here</a>.   
+The field/environment which accompanies the seminar video (and is shown to the right) can be found <a href="https://drive.google.com/file/d/1QdL3CeOXE8mtGNxh_w3v_KyATEzpIhMy/view?usp=sharing"> here</a>. This world will NOT work with the latest release (only with release 3), but it is here for reference if anyone would like to have a go at it.
 
 
 <p>
