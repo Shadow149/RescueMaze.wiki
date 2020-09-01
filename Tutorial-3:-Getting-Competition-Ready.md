@@ -53,8 +53,8 @@ After working through this tutorial, there are many way of improving your progra
 
 **Advanced Sensing**
 
-* Computer Vision for victim type (detecting letters).  To do this, look at using OpenCV with Python --> There are many different approaches for doing this, such as [this approach](https://www.pyimagesearch.com/2018/08/20/opencv-text-detection-east-text-detector/). 
-* Use the gyroscope for more robust navigation - another sensor you can expose the gryoscope.  This can be used for identifying the direction of heading etc. Investigate how this could aim navigation
+* Computer Vision for victim type (detecting letters).  To do this, look at using OpenCV with Python --> There are many different approaches for doing this, such as [this approach](https://www.pyimagesearch.com/2018/08/20/opencv-text-detection-east-text-detector/). We also provided some basic step by step examples for you [here](https://github.com/Shadow149/RescueMaze/tree/master/docs/tutorials/Vision).
+* Use the gyroscope for more robust navigation - another sensor you can expose the gryoscope.  This can be used for identifying the direction of heading etc. Investigate how this could aim navigation. 
 
 **Mapping & Search Algorithmns**
 
