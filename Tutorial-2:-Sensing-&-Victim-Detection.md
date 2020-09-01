@@ -44,9 +44,9 @@ Remember, for help/advice, or if you want to share ideas, head to [discord](http
 
 ## Exemplar Code
 
-The full uninterrupted program used in the seminar can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2.py).
+The full uninterrupted program used in the seminar can be found [here](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2.py). This code will only run with release 3.
 
-Below we dive into the [example code](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2_webinar_updated.py) developed step by step, explaining what is going on. This is an up to date version of code discussed in the seminar video.
+Below we dive into the [example code](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2_webinar_updated.py) developed step by step, explaining what is going on. This is an up to date version of code discussed in the seminar video, able to run including and after release 6. 
 
 Try and build this up by yourself first, referring back to this if you need.  
 
