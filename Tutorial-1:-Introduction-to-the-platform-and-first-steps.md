@@ -211,14 +211,14 @@ while robot.step(timeStep) != -1:
     # Check left and right sensors to avoid walls,
     for i in range(2):                             # Loop through the two sensors for each of the left and right
         #for sensors on the left, either
-        if leftSensors[i].getValue() > 80:
+        if leftSensors[i].getValue() > 0.05:
             turn_right()                           # We see a wall on the left, so turn right away from the wall
         #for sensors on the right, either
-        elif rightSensors[i].getValue() > 80:
+        elif rightSensors[i].getValue() > 0.05:
             turn_left()
     
     #for both front sensors
-    if frontSensors[0].getValue() > 80 and frontSensors[1].getValue() > 80:
+    if frontSensors[0].getValue() > 80 and frontSensors[1].getValue() > 0.05:
         spin()
 
     wheel_left.setVelocity(speeds[0])              # Send the speed values we have chosen to the robot
