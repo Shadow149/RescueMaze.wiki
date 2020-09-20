@@ -422,3 +422,79 @@ else:
     wheel_left.setVelocity(speeds[0])
     wheel_right.setVelocity(speeds[1])
 ``` 
+
+## Using the in-built visual victim detection API
+
+If you wish to use the in-built visual victim detection API, follow these instructions. 
+
+First, when calling the camera, add an extra line after enabling the camera as such: 
+``` python
+camera = robot.getCamera("camera")
+camera.enable(timeStep)
+camera.recognitionEnable(timeStep)
+``` 
+
+The final line `camera.recognitionEnable(timeStep)` allows you to enable the us of this API. 
+
+
+To detect the victims add the following functions in your code. 
+
+``` python
+def nearObject_InBuilt(position):
+    return math.sqrt((position[0] ** 2) + (position[2] ** 2)) < 0.10
+
+def getVisibleVictims_InBuilt():
+    #get all objects the camera can see
+    objects = camera.getRecognitionObjects()
+
+    victims = []
+
+    for item in objects:
+        if item.get_colors() == [1,1,1]:
+            victim_pos = item.get_position()
+            victims.append(victim_pos)
+
+    return victims
+``` 
+
+These two have the same functionality as `nearObject` and `getVisibleVictims` in the sample code, but are tailored for the in-built API. 
+
+Finally, change the `stopAtVisualVictim` as such: 
+
+``` python
+# Stop at a victim once it is detected
+def stopAtVisualVictim():
+    global messageSent, victimDetectedGlobal
+    #get all the victims the camera can see
+    victims = getVisibleVictims()
+
+    foundVictim = False
+
+    #if we are near a victim, stop and send a message to the supervisor
+    for victim in victims:
+        if nearObject(victim[0]) and not foundVictim and not victimDetectedGlobal:
+            stop()
+            sendVictimMessage('H') # <- Put detected victim type here
+            print("Found visual victim!!")
+            foundVictim = True
+
+            victimDetectedGlobal = True
+        else:
+            print("It's too far away.")
+
+    # To call the in_built API
+    victims = getVisibleVictims_InBuilt()
+    for victim in victims:
+        if nearObject_InBuilt(victim) and not foundVictim and not victimDetectedGlobal:
+            stop()
+            sendVictimMessage('H') # <- Put detected victim type here
+            print("Found visual victim!!")
+            foundVictim = True
+            victimDetectedGlobal = True
+
+
+    if not foundVictim:
+        messageSent = False
+``` 
+
+The 8 lines below `# To call the in_built API` is new. 
