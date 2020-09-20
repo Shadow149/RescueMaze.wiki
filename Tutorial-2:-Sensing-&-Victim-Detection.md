@@ -425,43 +425,44 @@ else:
 
 ## Using the in-built visual victim detection API
 
-If you wish to use the in-built visual victim detection API, follow these instructions. 
+If you wish to use the in-built visual victim detection API instead of using OpenCV, follow these instructions using the [alternative sample code](https://github.com/Shadow149/RescueMaze/blob/master/docs/tutorials/code2_using_inbuilt_API.py). There are three main changes. 
 
-First, when calling the camera, add an extra line after enabling the camera as such: 
+Firstly, `detectVisualSimple` is deleted since we are not using OpenCV any more. 
+
+Secondly, when calling the camera, add an extra line after enabling the camera as such: 
 ``` python
-camera = robot.getCamera("camera")
+camera = robot.getCamera("camera_centre")
 camera.enable(timeStep)
 camera.recognitionEnable(timeStep)
 ``` 
+(similar thing for left and right camera)
 
-The final line `camera.recognitionEnable(timeStep)` allows you to enable the us of this API. 
-
-
-To detect the victims add the following functions in your code. 
+Thirdly, three functions are modified to fit this API: `nearObject`, `getVisibleVictims`, and `stopAtVisualVictim`.  
 
 ``` python
-def nearObject_InBuilt(position):
-    return math.sqrt((position[0] ** 2) + (position[2] ** 2)) < 0.10
+# return True/False if the robot is near an object.
+def nearObject(position):
+    return math.sqrt((position[0] ** 2) + (position[2] ** 2)) < victimProximity
 
-def getVisibleVictims_InBuilt():
-    #get all objects the camera can see
-    objects = camera.getRecognitionObjects()
+
+# Get visible victims using the raw camera input and a simple opencv function
+def getVisibleVictims():
+    #get all objects each camera can see
 
     victims = []
+    cameras = [camera, cameral, camerar]
 
-    for item in objects:
-        if item.get_colors() == [1,1,1]:
-            victim_pos = item.get_position()
-            victims.append(victim_pos)
+    for cam in cameras:
+        objects = cam.getRecognitionObjects()
+
+        for item in objects:
+            if item.get_colors() == [1,1,1]:
+                victim_pos = item.get_position()
+                victims.append(victim_pos)
 
     return victims
-``` 
 
-These two have the same functionality as `nearObject` and `getVisibleVictims` in the sample code, but are tailored for the in-built API. 
 
-Finally, change the `stopAtVisualVictim` as such: 
-
-``` python
 # Stop at a victim once it is detected
 def stopAtVisualVictim():
     global messageSent, victimDetectedGlobal
@@ -472,29 +473,16 @@ def stopAtVisualVictim():
 
     #if we are near a victim, stop and send a message to the supervisor
     for victim in victims:
-        if nearObject(victim[0]) and not foundVictim and not victimDetectedGlobal:
+        if nearObject(victim) and not foundVictim and not victimDetectedGlobal:
             stop()
             sendVictimMessage('H') # <- Put detected victim type here
             print("Found visual victim!!")
             foundVictim = True
 
             victimDetectedGlobal = True
-        else:
-            print("It's too far away.")
-
-    # To call the in_built API
-    victims = getVisibleVictims_InBuilt()
-    for victim in victims:
-        if nearObject_InBuilt(victim) and not foundVictim and not victimDetectedGlobal:
-            stop()
-            sendVictimMessage('H') # <- Put detected victim type here
-            print("Found visual victim!!")
-            foundVictim = True
-            victimDetectedGlobal = True
-
 
     if not foundVictim:
         messageSent = False
 ``` 
 
-The 8 lines below `# To call the in_built API` is new. 
+The `nearObject` now uses the Pythagoras theorem to find the distance from the robot to the victim. This is because the in built API will return the correct relative position from the robot. The function `getVisibleVictims` goes through all the cameras and visible objects to then append them into a list `victims` which is returned. Finally, `stopAtVisualVictim` is slightly changed by calling `nearObject(victim)` (instead of `nearObject(victim[0])` in the original sample code). 
